@@ -68,4 +68,4 @@ bash report/build.sh
 python scripts/export_results.py runs/extended_26m results/extended_26m
 ```
 
-英文 LaTeX 技术报告位于 `report/main.tex`，编译结果为 `report/main.pdf`。报告已使用老师提供的 Overleaf 模板，当前为 14 页，模板来源和版式设置见 [TEMPLATE.md](../report/TEMPLATE.md)。其表格由实测文件生成，不手工填写实验数字。`report/student.tex` 已填写姓名林宏宇、学号23320093，以及 GitHub 提交地址。
+英文 LaTeX 技术报告位于 `report/main.tex`，编译结果为 `report/main.pdf`。报告已使用老师提供的 Overleaf 模板，当前为 15 页，模板来源和版式设置见 [TEMPLATE.md](../report/TEMPLATE.md)。其表格由实测文件生成，不手工填写实验数字。`report/student.tex` 已填写姓名林宏宇、学号23320093，以及 GitHub 提交地址。

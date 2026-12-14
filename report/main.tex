@@ -10,11 +10,11 @@ We adapt the official 26M MiniMind2-Small backbone to maze navigation. The model
 in a custom maze environment. On 192 generated in-distribution (ID) maps spanning 4-by-4, 8-by-8
 and 16-by-16 sizes, PPO raises mean success across three training seeds from 83.85\% to
 94.79\% (+10.94 percentage points, paired 95\% interval [5.90, 16.15]).
-The Brier objective lowers the ID Noul Brier score by 0.0279. The risk-only and combined
-policies record zero collisions on the generated ID and out-of-distribution (OOD) cohorts.
-The combined policy's ID success differs from PPO by +0.17 points (95\% interval [-2.43, 2.78]).
-Disabling risk adjustment at fixed weights raises its ID collision rate to 14.14\%.
-A separate full-map experiment varies propagation depth to study routing without visitation memory.
+The risk-only and combined policies record zero collisions on the generated ID and
+out-of-distribution (OOD) cohorts. At fixed policy, refitting Noul from complete greedy
+episodes raises failure PR-AUC from 0.04376 to 0.17262 on 768 new held-out maps. A baseline
+conditioned only on maze size reaches 0.12850. A separate full-map experiment varies
+propagation depth to study routing without visitation memory.
 \end{abstract}
 
 \chapter{Introduction}
@@ -345,6 +345,47 @@ without visitation history in Section~\ref{sec:planningfollowup}.
 
 \input{generated_latency}
 
+\section{Noul refit on complete episodes}\label{sec:noulrefit}
+The PPO auxiliary target is available for states whose episode ends within the current
+32-step rollout. The initial state of a 128-step timeout therefore receives no failure
+label from that episode, even though evaluation scores Noul at the initial state.
+To align supervision with evaluation, we fit a new linear Noul head to the frozen
+backbone's initial observations and complete greedy episode outcomes.
+
+For each of the three full-policy checkpoints, we keep the Actor, shared backbone, and
+risk and memory adjustments fixed. We fit the head with Brier loss and an L2 penalty on
+768 new generated calibration maps. We use another 768 maps for testing, with 256 per
+size in each split. Map groups are disjoint from the public data, original holdouts
+and audited PPO training maps. Each predictor is scored on the same test trajectories
+and outcomes. The pooled baseline predicts the calibration success rate for its policy.
+The size-only baseline estimates a separate calibration rate for each maze size.
+Greedy replay also matches every archived action sequence on the 192 original ID maps
+for all three checkpoints.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrr}
+\toprule
+Initial success predictor & Brier $\downarrow$ & Failure PR-AUC $\uparrow$ \\
+\midrule
+Original Noul & 0.06159 & 0.04376 \\
+Pooled calibration success rate & 0.05660 & 0.05990 \\
+Calibration success rate by size & \textbf{0.05343} & 0.12850 \\
+Refitted Noul & 0.05375 & \textbf{0.17262} \\
+\bottomrule
+\end{tabular}
+\caption{Start-state predictions on the same complete test episodes for each frozen
+policy. Values are means across the three training seeds. PR-AUC is average precision,
+with failure as the positive class and $1-p_{\mathrm{Noul}}$ as its score.}
+\label{tab:noulrefit}
+\end{table}
+
+The refitted head's paired Brier difference is $-0.00784$ relative to original Noul
+(95\% interval $[-0.01164,-0.00424]$) and $+0.00032$ relative to the size-only baseline
+(95\% interval $[-0.00184,+0.00220]$). The latter interval spans zero.
+Failure PR-AUC rises from 0.04376 for original Noul and 0.12850 for the size-only
+baseline to 0.17262 for the refitted head. On the 16-by-16 subset, the corresponding
+values are 0.13595, 0.13932, and 0.19806.
+
 \input{planning_followup}
 
 \chapter{Conclusions and limitations}
@@ -358,10 +399,10 @@ showing the contribution of multi-step propagation to routing without visit coun
 
 The local policy uses shaped rewards and visit history. The full-map comparison changes
 both observation coverage and architecture, and its success-rate ceiling leaves little room
-to compare auxiliary objectives. Also, the Noul Brier score depends on the policy's episode
-outcomes as well as its probability predictions. Difficult layouts and fixed-policy calibration
-tests would help distinguish these effects. The reported evidence covers the evaluated
-Maze tasks with the 26M backbone.
+to compare auxiliary objectives. Across different policies, Noul Brier also reflects
+differences in outcomes. The fixed-policy study in Section~\ref{sec:noulrefit} holds those
+outcomes constant and measures how the new head changes predictions on generated ID maps.
+Transfer to harder layouts and other policies remains to be evaluated.
 
 \ifx\RepositoryURL\empty\else
   \noindent\textbf{Code and experimental records.} \RepositoryURL.

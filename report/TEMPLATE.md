@@ -27,7 +27,7 @@
 - [template-preamble.tex](template-preamble.tex)：实际使用的模板导言区及填写后的页眉页脚。
 - [main.tex](main.tex)：报告正文入口，引用模板导言区。
 - [student.tex](student.tex)：姓名、学号及待填写的 GitHub 仓库链接。
-- [main.pdf](main.pdf)：按模板编译后的报告，当前为 14 页。
+- [main.pdf](main.pdf)：按模板编译后的报告，当前为 15 页。
 
 在项目根目录执行：
 

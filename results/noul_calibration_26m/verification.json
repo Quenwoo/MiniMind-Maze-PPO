@@ -1,0 +1,19 @@
+{
+  "automated_tests_passed": 49,
+  "replayed_original_test_episodes_by_seed": [
+    192,
+    192,
+    192
+  ],
+  "calibration_failure_counts_by_seed": [
+    32,
+    32,
+    36
+  ],
+  "exploratory_failure_pr_auc_size16": {
+    "original": 0.13594773430285603,
+    "constant": 0.13932291666666666,
+    "refit": 0.19806459196996987,
+    "size_constant": 0.13932291666666666
+  }
+}

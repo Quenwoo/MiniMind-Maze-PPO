@@ -112,6 +112,19 @@ flowchart LR
 
 [实测结果与分析](docs/EXTENDED_RESULTS.md) · [原始统计](results/extended_26m/analysis/summary.json) · [失败轨迹](results/extended_26m/analysis/figures/trajectories.png)
 
+### 固定策略下的 Noul 起点校准
+
+使用完整的贪心回合为起点回填成功或失败，在 768 张独立地图上只重训 Noul 头。各预测器在另外 768 张留出地图上共享同一批轨迹和结果。
+
+| 预测器 | Brier ↓ | 失败 PR-AUC ↑ |
+| --- | ---: | ---: |
+| 原版 Noul | 0.06159 | 0.04376 |
+| 全局校准成功频率 | 0.05660 | 0.05990 |
+| 按尺寸校准成功频率 | **0.05343** | 0.12850 |
+| 重训 Noul | 0.05375 | **0.17262** |
+
+[校准协议与复现命令](docs/NOUL_CALIBRATION.md) · [实测统计](results/noul_calibration_26m/summary.json)
+
 ### 无访问记忆的全图规划
 
 在单独的全图实验中，关闭访问记忆后，规划器和无记忆局部 PPO 的 ID 成功率分别为 **100%** 和 **12.33%**。这是全图输入和规划架构的联合收益。同一全图架构的 SFT 已达到 100%。固定组合组检查点后，规划传播由 **1 次增至 128 次**，成功率从 **12.85% 升至 100%**。
@@ -152,7 +165,7 @@ Smoke 配置使用约 0.52M 参数的小模型，仅验证执行流程。正式 
 
 - **实验记录** · [局部观察实验](results/extended_26m/) · [全图规划实验](results/planning_26m/) · [全图规划复现步骤](docs/PLANNING_STUDY.md#复现)
 - **版本与许可** · [预训练权重版本与校验值](third_party/minimind/PRETRAINED.json) · [数据来源](results/extended_26m/data_provenance.json) · [MiniMind 与 NanoJev 参考代码及许可证](NOTICE)
-- **验证** · 45 项自动测试覆盖候选一致性、回合边界、PPO 动作支持集合、地图隔离和规划行为。[验证记录](results/planning_26m/verification.json)
+- **验证** · 49 项自动测试覆盖候选一致性、回合边界、PPO 动作支持集合、地图隔离、规划行为及起点校准。[验证记录](results/noul_calibration_26m/verification.json)
 
 ### 三种子正式训练
 
@@ -208,9 +221,10 @@ python -m maze_rl --config configs/extended_26m.json --device cpu demo \
 
 | 文档 | 内容 |
 | --- | --- |
-| [英文报告 PDF](report/main.pdf) · [LaTeX 源码](report/main.tex) | 老师提供的 Overleaf 模板，14 页 |
+| [英文报告 PDF](report/main.pdf) · [LaTeX 源码](report/main.tex) | 老师提供的 Overleaf 模板，15 页 |
 | [作业要求与证据对应](docs/REQUIREMENTS_COVERAGE.md) · [算法与上游阅读说明](docs/IMPLEMENTATION.md) | B2 各步骤的实现、实验和源码注释 |
 | [扩展版运行说明](docs/EXTENDED.md) · [扩展版实测结果](docs/EXTENDED_RESULTS.md) | 官方权重迁移、多尺寸训练、三种子结果与消融 |
+| [起点成功概率校准](docs/NOUL_CALIBRATION.md) | 完整回合监督、常数基线、Brier 与失败 PR-AUC |
 | [规划实验设计](docs/PLANNING_STUDY.md) · [规划实验结果](docs/PLANNING_RESULTS.md) | 完整地图、无访问记忆对照和传播深度分析 |
 | [报告模板说明](report/TEMPLATE.md) · [来源与许可证](NOTICE) | 模板来源、本地编译和上游授权 |
 | [初始版本运行说明](docs/USAGE.md) · [初始版本结果](docs/RESULTS.md) | 早期实现与单种子实验记录 |

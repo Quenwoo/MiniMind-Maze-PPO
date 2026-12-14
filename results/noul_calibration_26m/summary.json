@@ -1,0 +1,167 @@
+{
+  "protocol": {
+    "training_seeds": [
+      17,
+      29,
+      43
+    ],
+    "split_seeds": {
+      "calibration": 826043,
+      "test": 926043
+    },
+    "maps_per_size_per_split": 256,
+    "training_sizes": [
+      4,
+      8,
+      16
+    ],
+    "wall_fraction": 0.25,
+    "topology": "random",
+    "max_steps": 128,
+    "checkpoint_sha256": {
+      "17": "75540f9297a69fa70e6e22a8683867ac06ee1e3382d6758e127d9a3753282eaa",
+      "29": "9fefc1f3380c5cae0e6d65aa8b144576a486105c2430bd3388cb9d54c6267c19",
+      "43": "700c3aea24afd1921cc743b89d1f0c55f489fa97d377abe606deb03cc3eae072"
+    },
+    "fit_objective": "start-state Brier loss plus L2 on standardized coefficients",
+    "l2": 0.01,
+    "eval_batch_size": 192,
+    "policy": "frozen full, greedy",
+    "audit": {
+      "calibration": {
+        "public": 0,
+        "original_holdouts": 0,
+        "ppo_training": 0
+      },
+      "test": {
+        "public": 0,
+        "original_holdouts": 0,
+        "ppo_training": 0
+      },
+      "calibration_test_overlap": 0
+    },
+    "source_sha256": {
+      "maze_rl/noul_calibration.py": "8e22f5a4df9bbf5cae51874933a0556dbe6d29926ca0a76eeb2d67865089f21f",
+      "maze_rl/evaluate.py": "adccbcaaa7c0c96a1de49b7fee0107d904d2bcd02f6af911c43d0d02448d97bd",
+      "maze_rl/model.py": "bee415e0ff0ee5fb1e53087a7cb8fe65dcf730b800ab1f6f0a79a3abfb91dd16",
+      "maze_rl/env.py": "517c8a8a78809325463685b14e378c3bb6d2f1a3997b1c2a1c226d1553ea9c51",
+      "maze_rl/ppo.py": "9d4fc95a3aa2a1ce98b3006b42516927a79d5914f5a116c2d35e600c2f6175bc"
+    }
+  },
+  "scoring_sha256": "45dc779a5e2b90db135c7ebc85f30d152318cc4fc2e417ecdbc2803fde41a34c",
+  "failure_counts_by_seed": [
+    53,
+    41,
+    44
+  ],
+  "metrics": {
+    "original": {
+      "brier": 0.06159252541586081,
+      "failure_pr_auc": 0.043762996803360876,
+      "brier_by_seed": [
+        0.0703496940303105,
+        0.054058462609428405,
+        0.06036941960784351
+      ],
+      "failure_pr_auc_by_seed": [
+        0.05514651832571789,
+        0.03589319014630136,
+        0.040249281938063375
+      ]
+    },
+    "constant": {
+      "brier": 0.05659541377314817,
+      "failure_pr_auc": 0.059895833333333336,
+      "brier_by_seed": [
+        0.06499565972222224,
+        0.05067274305555556,
+        0.054117838541666664
+      ],
+      "failure_pr_auc_by_seed": [
+        0.06901041666666667,
+        0.053385416666666664,
+        0.057291666666666664
+      ]
+    },
+    "refit": {
+      "brier": 0.053754633172172106,
+      "failure_pr_auc": 0.17261767113141455,
+      "brier_by_seed": [
+        0.06166279625851328,
+        0.0472598520821624,
+        0.052341251175840646
+      ],
+      "failure_pr_auc_by_seed": [
+        0.1641156348837925,
+        0.2007203483871184,
+        0.15301703012333273
+      ]
+    },
+    "size_constant": {
+      "brier": 0.05343288845486111,
+      "failure_pr_auc": 0.128495872859404,
+      "brier_by_seed": [
+        0.06097412109375,
+        0.047770182291666664,
+        0.051554361979166664
+      ],
+      "failure_pr_auc_by_seed": [
+        0.14733195754716982,
+        0.12380907012195122,
+        0.11434659090909091
+      ]
+    }
+  },
+  "calibration_success_rate_by_seed_and_size": {
+    "17": {
+      "4": 1.0,
+      "8": 0.98046875,
+      "16": 0.89453125
+    },
+    "29": {
+      "4": 1.0,
+      "8": 0.96875,
+      "16": 0.90625
+    },
+    "43": {
+      "4": 1.0,
+      "8": 0.9609375,
+      "16": 0.8984375
+    }
+  },
+  "paired_brier": {
+    "refit_minus_original": {
+      "difference": -0.007837892243688697,
+      "ci95": [
+        -0.011637250066698543,
+        -0.0042440129455435455
+      ],
+      "training_seeds": 3,
+      "maze_cases": 768,
+      "bootstrap_repetitions": 10000,
+      "bootstrap_seed": 67091
+    },
+    "refit_minus_constant": {
+      "difference": -0.002840780600976043,
+      "ci95": [
+        -0.005847616518607245,
+        -7.481068296089626e-06
+      ],
+      "training_seeds": 3,
+      "maze_cases": 768,
+      "bootstrap_repetitions": 10000,
+      "bootstrap_seed": 67091
+    },
+    "refit_minus_size_constant": {
+      "difference": 0.0003217447173109974,
+      "ci95": [
+        -0.0018356055418712973,
+        0.002204797218705417
+      ],
+      "training_seeds": 3,
+      "maze_cases": 768,
+      "bootstrap_repetitions": 10000,
+      "bootstrap_seed": 67091
+    }
+  }
+}

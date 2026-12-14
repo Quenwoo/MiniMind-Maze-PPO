@@ -95,9 +95,9 @@
   ],
   "report": {
     "path": "report/main.pdf",
-    "pages": 14,
-    "sha256": "aba1c59515ec3efcd598cf24c41e56f8a658041e372ee6805b9a5fef84511a76",
-    "scope": "original local-observation study and separately registered memory-free planning follow-up",
+    "pages": 15,
+    "sha256": "fdd8b23cb565cf6fd90231425c7f08cdab0a7fa424bc1b2cf27315901a478f5b",
+    "scope": "local-observation experiments, fixed-policy Noul refit, and memory-free full-map planning",
     "student_name": "林宏宇",
     "student_id": "23320093",
     "undefined_references": false,

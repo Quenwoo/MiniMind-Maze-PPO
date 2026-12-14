@@ -1,0 +1,49 @@
+{
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "split_seeds": {
+    "calibration": 826043,
+    "test": 926043
+  },
+  "maps_per_size_per_split": 256,
+  "training_sizes": [
+    4,
+    8,
+    16
+  ],
+  "wall_fraction": 0.25,
+  "topology": "random",
+  "max_steps": 128,
+  "checkpoint_sha256": {
+    "17": "75540f9297a69fa70e6e22a8683867ac06ee1e3382d6758e127d9a3753282eaa",
+    "29": "9fefc1f3380c5cae0e6d65aa8b144576a486105c2430bd3388cb9d54c6267c19",
+    "43": "700c3aea24afd1921cc743b89d1f0c55f489fa97d377abe606deb03cc3eae072"
+  },
+  "fit_objective": "start-state Brier loss plus L2 on standardized coefficients",
+  "l2": 0.01,
+  "eval_batch_size": 192,
+  "policy": "frozen full, greedy",
+  "audit": {
+    "calibration": {
+      "public": 0,
+      "original_holdouts": 0,
+      "ppo_training": 0
+    },
+    "test": {
+      "public": 0,
+      "original_holdouts": 0,
+      "ppo_training": 0
+    },
+    "calibration_test_overlap": 0
+  },
+  "source_sha256": {
+    "maze_rl/noul_calibration.py": "8e22f5a4df9bbf5cae51874933a0556dbe6d29926ca0a76eeb2d67865089f21f",
+    "maze_rl/evaluate.py": "adccbcaaa7c0c96a1de49b7fee0107d904d2bcd02f6af911c43d0d02448d97bd",
+    "maze_rl/model.py": "bee415e0ff0ee5fb1e53087a7cb8fe65dcf730b800ab1f6f0a79a3abfb91dd16",
+    "maze_rl/env.py": "517c8a8a78809325463685b14e378c3bb6d2f1a3997b1c2a1c226d1553ea9c51",
+    "maze_rl/ppo.py": "9d4fc95a3aa2a1ce98b3006b42516927a79d5914f5a116c2d35e600c2f6175bc"
+  }
+}
