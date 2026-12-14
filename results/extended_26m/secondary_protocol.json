@@ -1,0 +1,31 @@
+{
+  "purpose": "post-training diagnostics, no model selection",
+  "memory_ablation": {
+    "methods": [
+      "full"
+    ],
+    "conditions": [
+      "default",
+      "no-memory",
+      "no-risk",
+      "no-memory-no-risk"
+    ],
+    "training_seeds": [
+      17,
+      29,
+      43
+    ],
+    "cohort": "same registered test cohort",
+    "definition_no_memory": "zero visit/attempt input tokens and remove visit logit penalty"
+  },
+  "initialization_ablation": {
+    "seed": 17,
+    "model": "same local MiniMind2 architecture",
+    "conditions": [
+      "official-transfer",
+      "random"
+    ],
+    "sft_updates": 800,
+    "ppo": "not compared in this initialization diagnostic"
+  }
+}

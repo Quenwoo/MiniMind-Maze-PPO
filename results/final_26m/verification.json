@@ -1,0 +1,64 @@
+{
+  "unit_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 27,
+    "failed": 0
+  },
+  "cpu_smoke": {
+    "config": "configs/smoke.json",
+    "output": "runs/final_smoke",
+    "variants": [
+      "ppo",
+      "calibration",
+      "risk",
+      "full"
+    ],
+    "completed": true
+  },
+  "wheel_build": {
+    "completed": true,
+    "checked_files": [
+      "configs/default.json",
+      "third_party/nanojev/DATA_FILES.json",
+      "third_party/minimind/LICENSE",
+      "maze_rl/ppo.py"
+    ]
+  },
+  "demo": {
+    "success": true,
+    "collision": false,
+    "steps": 4,
+    "shortest_path": 4
+  },
+  "map_audits": {
+    "calibration": {
+      "training_maps": 2062,
+      "overlap": []
+    },
+    "risk": {
+      "training_maps": 1997,
+      "overlap": []
+    },
+    "full": {
+      "training_maps": 1994,
+      "overlap": []
+    },
+    "ppo": {
+      "training_maps": 1979,
+      "overlap": []
+    }
+  },
+  "source_sha256": {
+    "maze_rl/__init__.py": "8410782fff9b66c5a90b906039d19daf362631a2a6442ce3708fdac3d1de7470",
+    "maze_rl/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "maze_rl/cli.py": "e9ae5957168d3e197bb33bed0f044c81241c46ac7a2ab69311a9ae5f331e791c",
+    "maze_rl/data.py": "b9050c9d65e0cf1c91372e3bb2aa03f0564c8732d0fd0f7e51e6e56be8422bb0",
+    "maze_rl/env.py": "efcd05c61ebc4788facc0d6fafc431d0b4feb9c3e39838ba4887d5aede8c13ae",
+    "maze_rl/evaluate.py": "092b72cdbe946a2d8d5f36e0a418228a12fa69c30c1aabec0fa50e96da577b3a",
+    "maze_rl/experiments.py": "f2733965b88f3167c878047d5b5cd4fdaca1a79aa5068e0ad8337f3134107bc6",
+    "maze_rl/model.py": "148d7fdd7c1ed0e0f3d9cd66d6bfb13a73266d548ea6cc57449bab3089750183",
+    "maze_rl/ppo.py": "b1d9b717bd628563946301bdb68c14bac96d1d1ed0776359ce35fad2c889ffa4",
+    "maze_rl/sft.py": "c5c3b182d97c481ff9127b546a86f98176533599a2824e0c102b3446d8b7e82a",
+    "maze_rl/utils.py": "bb52d330b7b5c9d062771ed34f0c5b3585bb0c9182715b00fe3f55d2a535cc98"
+  }
+}

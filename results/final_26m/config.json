@@ -1,0 +1,41 @@
+{
+  "model": "26m",
+  "max_size": 8,
+  "seed": 17,
+  "threads": 4,
+  "max_steps": 32,
+  "training_sizes": [
+    4
+  ],
+  "wall_fraction": 0.25,
+  "public_maze_fraction": 0.5,
+  "shaping_coef": 0.05,
+  "sft_steps": 300,
+  "sft_batch_size": 128,
+  "sft_lr": 0.0003,
+  "sft_eval_every": 50,
+  "num_envs": 16,
+  "rollout_steps": 32,
+  "ppo_updates": 40,
+  "ppo_epochs": 4,
+  "ppo_batch_size": 128,
+  "ppo_lr": 1e-05,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_epsilon": 0.2,
+  "value_clip": 0.2,
+  "vf_coef": 0.5,
+  "entropy_coef": 0.01,
+  "max_grad_norm": 0.5,
+  "target_kl": 0.03,
+  "calibration_coef": 0.5,
+  "risk_coef": 0.5,
+  "risk_threshold": 0.5,
+  "ppo_log_every": 10,
+  "eval_seed": 8091,
+  "eval_episodes": 64,
+  "eval_batch_size": 32,
+  "experiment_seeds": [
+    17
+  ]
+}

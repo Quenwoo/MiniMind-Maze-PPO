@@ -1,0 +1,372 @@
+\input{template-preamble}
+\graphicspath{{../results/extended_26m/analysis/figures/}{../runs/extended_26m/analysis/figures/}}
+\input{generated_results}
+\begin{document}
+\chapter*{Risk-Aware Probabilistic Decisions for Maze Navigation with a MiniMind Backbone}
+\begin{abstract}
+We adapt the official 26M MiniMind2-Small backbone to maze navigation. The model reads a fixed
+38-token local observation and predicts candidate action probabilities (Choice), task success
+(Noul), and action risk (Score). We train it on public NanoJev expert data before applying PPO
+in a custom maze environment. On 192 generated in-distribution (ID) maps spanning 4-by-4, 8-by-8
+and 16-by-16 sizes, PPO raises mean success across three training seeds from 83.85\% to
+94.79\% (+10.94 percentage points, paired 95\% interval [5.90, 16.15]).
+The Brier objective lowers the ID Noul Brier score by 0.0279. The risk-only and combined
+policies record zero collisions on the generated ID and out-of-distribution (OOD) cohorts.
+The combined policy's ID success differs from PPO by +0.17 points (95\% interval [-2.43, 2.78]).
+Disabling risk adjustment at fixed weights raises its ID collision rate to 14.14\%.
+A separate full-map experiment varies propagation depth to study routing without visitation memory.
+\end{abstract}
+
+\chapter{Introduction}
+This study addresses option B2 through maze navigation. It starts with an annotated
+study of MiniMind's model, data processing, and PPO training procedure.
+
+In a maze with a finite step budget, a locally feasible move may lead into a dead end,
+and a reachable goal may still be missed by the policy. These are distinct decision
+problems: the agent must choose among candidate moves, estimate whether it can finish
+within the budget, and assess the risk of each move.
+
+We formulate these quantities as three outputs of a common model: an action distribution
+(Choice), a task-success probability (Noul), and per-action risk (Score). We adapt
+MiniMind2-Small to this interface, pretrain it on public NanoJev expert demonstrations,
+and evaluate PPO in an independently implemented maze environment. A matched factorial design measures
+the contributions of a Brier auxiliary objective and predicted-risk constraints.
+A second experiment uses full-map value propagation to examine routing without
+visitation memory.
+
+\chapter{Model architecture}\label{sec:model}
+\section{Backbone and decision formulation}
+The backbone follows MiniMind's decoder architecture\cite{minimind}, which uses RMS
+normalization, rotary position embeddings, grouped-query attention, and SwiGLU
+feed-forward layers. The model processes an observation in one forward pass and uses a
+shared readout to score candidate actions and estimate task success. In the actor--critic
+formulation, the Actor parameterizes the action distribution and the Critic estimates
+discounted return. Policy updates use generalized advantage estimation and the clipped
+PPO objective described in Section~\ref{sec:training}. The episode ends when the agent
+reaches the goal or exhausts its step budget.
+
+The annotated MiniMind PPO trainer identifies the Actor initialization, the Critic's
+per-token value head, the backward GAE recursion, and the clipped policy loss. The upstream
+Actor assigns probabilities to the next token and the Critic values text prefixes. In the
+maze policy, the Actor normalizes readout scores over candidate moves and the Critic values
+maze states. The same PPO objective applies to action probabilities, with GAE computed
+from environment rewards and episode boundaries.
+
+\section{Official pretrained initialization}
+The published MiniMind2-Small checkpoint has 512 hidden units, eight layers, eight query heads,
+two key/value heads and a 1408-unit SwiGLU intermediate layer. Its vocabulary table contains
+6400 entries. We initialize the backbone from the official checkpoint with the original
+attention structure, including the absence of Q/K normalization. Across the main
+experiment, we use RMSNorm epsilon $10^{-6}$. The published checkpoint configuration
+uses $10^{-5}$.
+
+The grid vocabulary uses 234 reinitialized embedding rows. All Transformer layers and
+the other embedding rows retain their official values. Of 25,829,888 loaded backbone parameters,
+25,710,080 retain their pretrained values. The decision heads and local geometry projection
+are initialized separately.
+\section{Egocentric state and dynamic candidates}
+The original full-grid sequence grew quadratically with maze width and gave adjacent physical
+cells different sequence relationships as the width changed. The new input contains a board-size
+token, two relative goal-coordinate tokens, a centered 5-by-5 local window, four neighboring-cell
+visit counts, four action-attempt counts, a remaining-budget token and a final readout token.
+It always has 38 tokens. The goal offset is supplied by the environment; distant wall geometry,
+BFS distances, optimal actions and expert labels are absent from the input. Outside-board cells
+share the wall token. The representation is partially observable: locally identical states can
+require different globally optimal turns, so perfect shortest-path planning is not implied.
+
+Let $h$ denote the readout representation and $e_a$ a shared embedding of candidate action $a$.
+The model supports candidate subsets and reordered candidates. Let $g_a$ be a normalized learned
+embedding of the observed destination tile. The heads are
+\begin{align}
+ z_a &= q(h)^\top e_a / \sqrt{d} + w_g^\top g_a,\\
+ \pi(a\mid o,C) &= \operatorname{softmax}_{a\in C}(z_a),\\
+ p_{\mathrm{Noul}} &= \sigma(w_n^\top h+b_n),\qquad V(o)=w_v^\top h+b_v,\\
+ P(\mathrm{Score}_a=k) &= \operatorname{softmax}_k
+ \left(\operatorname{MLP}([h;\operatorname{LN}(e_a)+g_a])\right).
+\end{align}
+The model learns how observed destination features affect Choice and Score. The same scoring
+functions serve all actions, candidate orders and maze sizes, and return the full distributions
+in one forward pass. Tests check candidate permutation and subset consistency and checkpoint
+loading for both the original and extended representations.
+
+\paragraph{Example decision.}
+Table~\ref{tab:decision} shows step 2 of the saved 16-by-16 demonstration. At position
+$(2,8)$, Noul estimates a 0.9956 probability of reaching the goal. Choice initially ranks
+north first. Score assigns a 0.9996 probability of collision to east, which exceeds the
+masking threshold of 0.5. After visit and risk adjustments, south has the highest behavior
+probability (0.6414) and is selected. The episode reaches the goal in 15 steps with no collisions.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Move & Choice & Score distribution $(p_0,p_1,p_2)$ & Behavior probability \\
+\midrule
+North & 0.5044 & $(0.3435, 0.6561, 0.0004)$ & 0.2617 \\
+East  & 0.0076 & $(0.0003, 0.0001, 0.9996)$ & 0.0000 \\
+South & 0.4193 & $(0.4267, 0.5730, 0.0003)$ & 0.6414 \\
+West  & 0.0687 & $(0.2626, 0.7371, 0.0003)$ & 0.0969 \\
+\bottomrule
+\end{tabular}
+\caption{Second decision in the 16-by-16 demonstration. The Score distribution gives the
+probabilities of progress, a legal move without progress, and collision. Behavior
+probabilities include the visit and risk adjustments.}
+\label{tab:decision}
+\end{table}
+
+\chapter{Public supervision and independent environment}\label{sec:environment}
+\section{Data provenance and split integrity}
+We use grid-navigation and scaled-game policy examples from a fixed revision of
+NanoJev-Data~\cite{nanojev}. Choice learns from the published action probabilities or a
+uniform distribution over listed optimal moves. The public solvability labels supervise
+Noul. An independent breadth-first search validates both targets. We retain maps of side
+length at most 16 and preserve the official splits.
+To check split integrity, we group maps that share the same wall and goal layout up to
+rotation or reflection, irrespective of the agent's starting position.
+
+\input{generated_data_table}
+
+To increase coverage of larger mazes, we sample up to 64 reachable nonterminal positions
+per canonical public training map. An independent breadth-first search (BFS) teacher supplies
+derived Choice and Score labels. The training set contains 2496 original public records and
+3345 derived records, for 5841 states: 4709 at size 4, 316 at size 8, and 816 at size 16.
+The sampler weights states so that all three sizes are equally likely during SFT.
+
+The generated dev/test/OOD cohorts are fixed before PPO and disjoint from one another and from
+all public maps by canonical map group. Each contains 192 cases, with 64 per size. PPO samples
+from public training maps and generated maps outside the held-out groups. All 12 PPO map
+audits report zero overlap with the reserved evaluation groups.
+\section{Environment, rewards, and finite horizons}
+The independently implemented environment has four attempted moves: north, east, south and
+west. An attempted wall/outside move leaves the agent in place and records a collision. Reaching
+the goal terminates the episode; failure to reach it within 128 steps exhausts the task budget.
+The final allowed step can still succeed. Memory counts reset between episodes and are based
+only on visited cells and attempted actions. They do not contain hidden-map or teacher information.
+
+The base reward is $+1$ upon success, $-0.02$ for a nonterminal step, and an additional $-0.2$
+for a collision. Potential shaping\cite{ng1999shaping} adds
+\begin{equation}
+ F(s_t,s_{t+1})=\eta\left[\gamma\Phi(s_{t+1})-\Phi(s_t)\right],\qquad
+ \Phi(s)=-d_{\mathrm{BFS}}(s,g)/n.
+\end{equation}
+The coefficient is $\eta=0.2$, $\gamma=0.995$, and terminal potential is zero both at success
+and at the finite task deadline. BFS is used for teacher labels, reward shaping, audit metrics
+and the named oracle control, never for learned-policy action selection. All learning arms
+share the same reward function and initial supervised risk training; additional PPO risk labels
+are consumed only by the Brier-enabled arms. Because shaping contains
+an initial-state term, returns across maps are not interpreted as direct task-success probabilities.
+
+The distinction between a task deadline and a collector boundary is essential. A collector that
+stops after 32 transitions may continue the same environment in the next rollout. By contrast,
+the 128-step deadline is an actual failure condition. Treating both as generic time-limit
+truncation would incorrectly bootstrap reward beyond the task horizon. The extended trainer
+therefore sets the value bootstrap to zero at either a goal or a task deadline while preserving
+the continuation value at a rollout boundary. The original continuing-task mode remains available
+for reproducing the earlier experiments, but it is not the extended study's objective.
+
+\chapter{Supervised pretraining and PPO}\label{sec:training}
+\section{Typed-head supervision}
+Choice uses soft cross-entropy against the complete public optimal-action distribution. If
+several actions tie, they are not arbitrarily collapsed to one hard label. Choice loss is omitted
+for terminal or actionless states. Noul uses binary cross-entropy against public reachability
+during SFT. Score levels are defined as 0 for a legal shortest-path-progress move, 1 for a legal
+non-progress/unreachable move, and 2 for a collision. Its target uses a three-class cross-entropy.
+The SFT objective is
+\begin{equation}
+ L_{\mathrm{SFT}}=L_{\mathrm{Choice}}+0.5L_{\mathrm{Noul}}+0.5L_{\mathrm{Score}}
+                  +0.01\,\mathbb{E}[V(o)^2].
+\end{equation}
+The last term initializes the Critic near zero rather than equating reachability with return.
+Pretraining runs for 800 updates with batch size 128 and learning rate $10^{-4}$; the checkpoint
+with minimum public dev loss is selected. Test results do not select a checkpoint or a hyperparameter.
+
+\section{Actor, Critic, GAE and clipping}
+PPO\cite{schulman2017ppo} collects transitions from 16 independent environments. Half of reset
+samples use public training starts and half use newly generated solvable maps. The selected
+size is balanced in both sources. Collection freezes the old behavior log probability, old value,
+risk adjustment, memory adjustment and episode boundaries. Actor and Critic share the backbone
+but have distinct output heads. The advantage uses GAE\cite{schulman2016gae}:
+\begin{align}
+ \delta_t &= r_t+\gamma(1-d_t)V_{\mathrm{old}}(o_{t+1})-V_{\mathrm{old}}(o_t),\\
+ A_t &= \delta_t+\gamma\lambda(1-b_t)A_{t+1},\qquad
+ R_t=A_t+V_{\mathrm{old}}(o_t),
+\end{align}
+where $d_t$ marks a true goal or a task deadline, while $b_t$ marks any episode boundary.
+At a rollout cut, the final pre-reset state supplies the bootstrap and no next-episode values
+are substituted. The extended mode uses $\lambda=0.95$ and population-standard-deviation
+advantage normalization. Tests verify terminal and truncation examples by hand.
+
+For $\rho_t=\exp(\log\pi_{\theta}(a_t\mid o_t)-\log\pi_{\mathrm{old}}(a_t\mid o_t))$,
+the minimized Actor loss is
+\begin{equation}
+ L_{\mathrm{Actor}}=-\mathbb{E}\left[\min\left(\rho_tA_t,
+        \operatorname{clip}(\rho_t,1-\epsilon,1+\epsilon)A_t\right)\right].
+\end{equation}
+The Critic uses clipped squared-return regression. The combined loss adds a value coefficient
+of 0.5, subtracts an entropy coefficient of 0.01, clips gradient norm at 0.5, and stops additional
+minibatch updates if approximate KL exceeds 0.03. Four PPO epochs, minibatches of 128,
+$\epsilon=0.2$ and learning rate $10^{-5}$ are common to all arms. Each arm has 60 updates of
+$16\times32=512$ environment transitions, hence 30,720 transitions per training seed.
+
+\chapter{Decision mechanisms and proper-scoring improvement}\label{sec:mechanisms}
+\section{Visitation memory shared by the main arms}
+A local policy can oscillate when it cannot see the global route. The common behavior interface
+therefore adjusts logits using observed neighbor visits and action attempts:
+\begin{equation}
+ m_t(a)=-1.5\left[\log(1+N_t(\text{destination}_a))+
+                    0.5\log(1+N_t(o_t,a))\right].
+\end{equation}
+This history-based bias reduces the preference for repeatedly visited destinations.
+All main-study policies use the same adjustment. PPO includes it in both the old and updated
+behavior probabilities. Table~\ref{tab:memory} measures the effect of removing the visit inputs
+and the logit penalty from the trained policy.
+\section{Brier auxiliary objective}
+Calibration is evaluated as a property of probabilities, not inferred from classification
+accuracy\cite{guo2017calibration}. The Brier score is a proper scoring rule\cite{brier1950verification}.
+During PPO, Noul's target becomes the completed episode outcome, rather than SFT reachability.
+For an observed complete episode, $y=1$ indicates goal success and $y=0$ indicates budget failure.
+Rollout segments whose episode has not ended at the right edge are right-censored and are not
+assigned artificial failure labels. Score receives counterfactual per-action risk labels from
+the known training environment. The auxiliary term is
+\begin{equation}
+ L_{\mathrm{aux}}=\mathbb{E}_{\mathrm{completed}}[(p_{\mathrm{Noul}}-y)^2]
+ +\mathbb{E}_{a}\sum_{k=0}^{2}(P(\mathrm{Score}_a=k)-\mathbb{1}[k=k_a])^2.
+\end{equation}
+Its coefficient is 0.2 in the calibration and full arms. The calibration-only arm also updates
+risk predictions, so it is a joint proper-scoring auxiliary, not an isolated success-head experiment.
+
+\section{Predicted-risk constraints and frozen support}
+Let $r_a=\sum_{k=0}^2 kP(\mathrm{Score}_a=k)$. The risk-enabled arms subtract $0.5r_a$ from
+the behavior logit and mask a candidate if its predicted collision probability is at least 0.5.
+If every candidate is predicted unsafe, the action with minimum expected predicted risk is
+restored. This guarantees a defined distribution without consulting geometric ground truth.
+The actor's learned wall preference and this explicit predicted-risk mechanism are distinct.
+
+At collection time, the trainer records the combined risk and memory adjustment for each state.
+It freezes the adjustment during the rollout's PPO updates so the old and updated action
+probabilities share the same support. The trainer refreshes the masks and penalties at the
+next collection. Gradients flow through the Actor logits on the recorded support.
+
+\chapter{Experimental protocol and metrics}
+The main factorial design is SFT, PPO, PPO + calibration, PPO + risk and PPO + calibration + risk.
+For each training seed in $\{17,29,43\}$, all PPO arms fork from that seed's selected SFT checkpoint.
+Interaction budget, environment distribution, pretrained source, reward, optimizer settings,
+memory interface and evaluation rule are matched. Policies inevitably generate different
+trajectories, so matching seeds is not described as matching actual transitions. PPO uses the
+fixed final checkpoint; test outcomes do not select among its updates. A run protocol records
+the configuration, source hashes, cohort layouts and primary full-minus-PPO contrast before
+the formal test evaluations.
+
+The generated ID test uses wall probability 0.25; OOD uses 0.40 with the same supported sizes.
+Success rate is accompanied by collision attempts divided by total attempts, average steps,
+and success-weighted path length
+\begin{equation}
+ \mathrm{SPL}=\frac{1}{M}\sum_{i=1}^{M}S_i
+                  \frac{\ell_i^*}{\max(\ell_i^*,\ell_i)}.
+\end{equation}
+The oracle distance $\ell_i^*$ is used only after the decision, as a metric. Noul Brier and
+10-bin expected calibration error compare the initial prediction with the full evaluation
+episode outcome. Empty bins do not contribute. Probabilities exactly one are included in
+the last bin. The closed-loop main evaluation is greedy; training samples actions stochastically,
+so perfect transfer of success calibration between these decision rules is not assumed.
+
+Statistics report mean and sample standard deviation over training seeds, separately by size.
+For paired effects, a hierarchical bootstrap resamples training seeds and frozen maze indices
+using the same indices across compared methods. The analysis uses 10,000 resamples
+and reports percentile 95\% intervals for the three training seeds and fixed map cohorts.
+
+\chapter{Results and analysis}\label{sec:results}
+\paragraph{PPO versus supervised pretraining.}
+On the generated ID cohort, PPO raises success from 83.85\% to 94.79\% across the three seeds, a gain of
+10.94 percentage points (paired 95\% interval [5.90, 16.15]).
+On 16-by-16 generated ID maps, success increases from 70.31\% to 88.54\%.
+Table~\ref{tab:main} also shows higher OOD success and SPL after PPO.
+
+\paragraph{Brier objective and risk constraints.}
+Adding the Brier objective reduces the mean ID Noul Brier score from 0.0702 to 0.0423.
+The paired difference is $-0.0279$ (95\% interval $[-0.0519,-0.0048]$).
+The risk-only and combined policies record zero collisions on the generated ID and OOD
+cohorts. PPO's collision rates on these cohorts are 2.15\% and 2.18\%, respectively.
+With the combined policy's checkpoints fixed, removing the predicted-risk penalty and mask
+at inference raises the mean ID collision rate from 0.00\% to 14.14\% (Table~\ref{tab:memory}).
+\MainSummary{} The success-rate interval includes zero. Table~\ref{tab:effects} gives
+the success-rate contrasts for all three variants.
+
+\input{generated_main_table}
+
+\input{generated_effects}
+
+\begin{figure}[htbp]
+ \centering\includegraphics[width=\linewidth]{main_results.png}
+ \caption{Matched-budget results. Bars show the mean across three training seeds; error bars
+ are sample standard deviations, not confidence intervals. ID and density-shifted OOD are separate.}
+\end{figure}
+\begin{figure}[htbp]
+ \centering\includegraphics[width=\linewidth]{size_generalization.png}
+ \caption{Closed-loop success by maze size on the generated ID and OOD cohorts.}
+\end{figure}
+
+\input{generated_public_table}
+Table~\ref{tab:public} shows that every policy solves all public starts at sizes 4 and 8.
+For the 16-by-16 public subset, the three training seeds share the same 16 starts across
+four layout groups. Mean success is 50.00\% for SFT and 45.83\% for PPO on this subset.
+The public evaluation therefore complements the generated-map comparison with a small
+set of structured layouts on which mean success remains lower.
+\begin{figure}[htbp]
+ \centering\includegraphics[width=\linewidth]{learning_curves.png}
+ \caption{Training curves under the same interaction budget. Each success-rate point summarizes
+ episodes completed in its collection window.}
+\end{figure}
+\begin{figure}[htbp]
+ \centering\includegraphics[width=\linewidth]{reliability.png}
+ \caption{Reliability diagrams for initial Noul predictions. Each point shows the mean prediction
+ and observed success frequency in a probability bin.}
+\end{figure}
+
+\section{Failure modes and ablation interpretation}
+\input{generated_failures}
+\begin{figure}[htbp]
+ \centering\includegraphics[width=\linewidth]{trajectories.png}
+ \caption{Deterministically selected full-arm trajectories from seed 17: the first two failures
+ by map-group key, if present, and one large successful case. Blue is the attempted path, green
+ the start and red the goal.}
+\end{figure}
+Among the combined policy's 29 ID failures, four are classified as short cycles and 25
+as other timeouts (Table~\ref{tab:failures}). The classifier checks budget feasibility,
+collision dominance, and recent cycles in that order. The remaining timeouts show why
+completion and path efficiency are informative alongside collision rate.
+
+With the combined policy's checkpoints fixed, disabling visitation history and its penalty
+reduces ID success from 94.97\% to 63.37\% (Table~\ref{tab:memory}). This motivates retraining the local control
+without visitation history in Section~\ref{sec:planningfollowup}.
+
+\input{generated_ablation}
+
+\section{Inference cost}
+
+\input{generated_latency}
+
+\input{planning_followup}
+
+\chapter{Conclusions and limitations}
+PPO improves success on generated maps after public-data supervision and MiniMind
+initialization. The public 16-by-16 layouts remain challenging for both SFT and PPO.
+The Brier objective improves the observed probability score, and the risk constraint
+reduces collisions on the evaluation maps. In the full-map follow-up, the supervised
+planner already solves all evaluation cases. At fixed full-policy weights, raising the
+propagation depth from 1 to 128 iterations increases ID success from 12.85\% to 100\%,
+showing the contribution of multi-step propagation to routing without visit counts.
+
+The local policy uses shaped rewards and visit history. The full-map comparison changes
+both observation coverage and architecture, and its success-rate ceiling leaves little room
+to compare auxiliary objectives. Also, the Noul Brier score depends on the policy's episode
+outcomes as well as its probability predictions. Difficult layouts and fixed-policy calibration
+tests would help distinguish these effects. The reported evidence covers the evaluated
+Maze tasks with the 26M backbone.
+
+\ifx\RepositoryURL\empty\else
+  \noindent\textbf{Code and experimental records.} \RepositoryURL.
+\fi
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

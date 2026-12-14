@@ -1,0 +1,12 @@
+{
+  "device": "cuda",
+  "hardware": "Tesla V100S-PCIE-32GB",
+  "batch_size": 32,
+  "tokens": 38,
+  "repetitions": 50,
+  "mean_batch_ms": 10.870571285486221,
+  "p50_batch_ms": 10.774441063404083,
+  "p95_batch_ms": 11.4241112023592,
+  "amortized_ms_per_decision": 0.3397053526714444,
+  "scope": "resident FP32 model forward and behavior distribution; excludes tokenization/environment"
+}

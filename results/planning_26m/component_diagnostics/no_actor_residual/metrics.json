@@ -1,0 +1,19 @@
+{
+  "seed": 17,
+  "mode": "no_actor_residual",
+  "scope": "exploratory inference-only diagnostic, not retraining",
+  "generated_episodes": {
+    "episodes": 192,
+    "success_rate": 1.0,
+    "success_rate_wilson95": [
+      0.9803841471883398,
+      0.9999999999999999
+    ],
+    "mean_return": 0.9565836588541666,
+    "mean_steps": 16.6875,
+    "collision_rate": 0.0,
+    "spl": 1.0,
+    "noul_brier": 2.2627594606546473e-06,
+    "noul_ece": 0.0007261168211698532
+  }
+}

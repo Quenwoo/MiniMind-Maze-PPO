@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/jingyaogong/minimind",
+  "revision": "96de8920ad12d888fb5c1c8ab4a42065f4c2ed98",
+  "files": {
+    "model_minimind.py": {
+      "path": "model/model_minimind.py",
+      "sha256": "333fd29bf3b25009542fad58a304b00a214fbadc0a379b669e1130e68d1cae53"
+    },
+    "trainer_ppo.py": {
+      "path": "trainer/train_ppo.py",
+      "sha256": "d7d361e8e23921efdf7004bf9366cb56e100fab14708bccd16897fbeee64f72f"
+    },
+    "lm_dataset.py": {
+      "path": "dataset/lm_dataset.py",
+      "sha256": "7e6eb82f760d2e7db3cfbc60a74bed9a179b7d8667fd8b49e4a3c010391707ab"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "README.upstream.md": {
+      "path": "README.md",
+      "sha256": "a42c13b6798af5433d11c851a507f1de4ec49c86a3f465c3c5664ea3835a7e60"
+    }
+  },
+  "local_changes": "Added Chinese assignment study comments only in model_minimind.py, trainer_ppo.py and lm_dataset.py; files.sha256 records original upstream bytes."
+}

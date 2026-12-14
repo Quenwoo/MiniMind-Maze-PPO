@@ -1,0 +1,197 @@
+{
+  "unit_tests": {
+    "passed": 45,
+    "failed": 0
+  },
+  "registered_training_sources_unchanged": true,
+  "source_sha256": {
+    "maze_rl/__init__.py": "8410782fff9b66c5a90b906039d19daf362631a2a6442ce3708fdac3d1de7470",
+    "maze_rl/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "maze_rl/analysis.py": "37eab3969bff0e966417149de7d5c77d36822f8bebbc29fd8d635c8f83add047",
+    "maze_rl/cli.py": "5b8c9bcdba437c426ca3b0c899f30a808f4763104852f51629e700465d447f46",
+    "maze_rl/data.py": "c365d75ebb5b39fcc99118d35c9a7129f490420b0805878a595ab0aa83a67099",
+    "maze_rl/env.py": "517c8a8a78809325463685b14e378c3bb6d2f1a3997b1c2a1c226d1553ea9c51",
+    "maze_rl/evaluate.py": "adccbcaaa7c0c96a1de49b7fee0107d904d2bcd02f6af911c43d0d02448d97bd",
+    "maze_rl/experiments.py": "8df356bd44efdf2ae3c077a8286f71203921c5dce2a77532cca86ae99f8c11dd",
+    "maze_rl/model.py": "bee415e0ff0ee5fb1e53087a7cb8fe65dcf730b800ab1f6f0a79a3abfb91dd16",
+    "maze_rl/planner.py": "384c63dea2dea827120e033170246a2505bfacb0fa40aaf3500057c806f3da96",
+    "maze_rl/ppo.py": "9d4fc95a3aa2a1ce98b3006b42516927a79d5914f5a116c2d35e600c2f6175bc",
+    "maze_rl/pretrained.py": "da3ff69ae0e3bb3d96a4d07cded79942473e5490e1826dbfdff7ab660c3b2eca",
+    "maze_rl/sft.py": "bf677d16c7d0d730f8e826737dbbbeb77c261f2c658ff3c4b1f413fc7ce19ce7",
+    "maze_rl/utils.py": "9bb2e019155042f02980099bbd9dd3f5f9818a30dda252d86f7c23be725cf94d"
+  },
+  "new_training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "planner_ppo_runs": 12,
+  "local_control_ppo_runs": 6,
+  "map_audits": [
+    {
+      "architecture": "planner",
+      "method": "ppo",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "ppo",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "ppo",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "calibration",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "calibration",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "calibration",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "risk",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "risk",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "risk",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "full",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "full",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "full",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "ppo",
+      "seed": 17,
+      "training_maps": 38,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "ppo",
+      "seed": 29,
+      "training_maps": 35,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "ppo",
+      "seed": 43,
+      "training_maps": 37,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "full",
+      "seed": 17,
+      "training_maps": 37,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "full",
+      "seed": 29,
+      "training_maps": 36,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "full",
+      "seed": 43,
+      "training_maps": 34,
+      "overlap": 0
+    }
+  ],
+  "observability": "full map for planner; local window for matched local control; no external visit history in either",
+  "within_planner_success_gain": {
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "training_seeds": 3,
+    "maze_cases": 192,
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 67091
+  },
+  "note": "Architecture/information gains are distinct from Brier+risk effects; planner SFT already reaches ceiling.",
+  "report": {
+    "path": "report/main.pdf",
+    "pages": 16,
+    "sha256": "f021b3084dbd6b36d096bddd1aa85ebe85e0d5f8856756f181586918732a92c5",
+    "scope": "original local-observation study and separately registered memory-free planning follow-up",
+    "student_name": "林宏宇",
+    "student_id": "23320093",
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "repository_url_status": "pending user upload; no upload performed",
+    "template": {
+      "source_url": "https://www.overleaf.com/read/jngkwhzxrfkb",
+      "project_id": "61b6ef8b9a80e4339e9d6758",
+      "documentclass": "memoir",
+      "options": [
+        "a4paper",
+        "12pt",
+        "oneside",
+        "article"
+      ],
+      "geometry_matches_original_template": true,
+      "all_pages_have_identity_header_and_current_total_footer": true,
+      "provenance_path": "report/template/PROVENANCE.json",
+      "header": "Student name and ID on one line; course on right; no date"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+MiniMind Maze PPO includes code from MiniMind:
+https://github.com/jingyaogong/minimind
+Revision: 96de8920ad12d888fb5c1c8ab4a42065f4c2ed98
+License: Apache-2.0, see third_party/minimind/LICENSE.
+Local modifications: Chinese educational comments only in the three reference
+Python files. The executable Maze training code is in maze_rl/.
+
+NanoJev references:
+https://github.com/TianyuCodings/NanoJev
+Revision: 45b629283ddeb3b3784806f352bbf5e97f71dd40
+License: MIT, see third_party/nanojev/LICENSE.
+Public data is downloaded from C-Tianyu/NanoJev-Data, pinned revision
+7afc5257c0f3ff0ba08512729888a51d94b40e7e. Its metadata records programmatic
+gold labels; stage2 metadata identifies its records as CC0-1.0.
+Retain upstream provenance and licenses when redistributing their materials.
+
+The extended study transfers official MiniMind2-Small parameters from revision
+8c0c0de640cd532fee03d329b95a58c56591b5bc. The checksum and transfer details are
+recorded in third_party/minimind/PRETRAINED.json and experiment metadata.
+
+Report typesetting follows the instructor's shared Overleaf template:
+https://www.overleaf.com/read/jngkwhzxrfkb
+Original template sources and provenance are retained in report/template/.
+The language and header placeholders are adapted for this English report.

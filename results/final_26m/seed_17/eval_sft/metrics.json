@@ -1,0 +1,112 @@
+{
+  "checkpoint": "runs/final_26m/seed_17/sft/best.pt",
+  "variant": "sft",
+  "split": "test",
+  "eval_seed": 8091,
+  "config": {
+    "model": "26m",
+    "max_size": 8,
+    "seed": 17,
+    "threads": 4,
+    "max_steps": 32,
+    "training_sizes": [
+      4
+    ],
+    "wall_fraction": 0.25,
+    "public_maze_fraction": 0.5,
+    "shaping_coef": 0.05,
+    "sft_steps": 300,
+    "sft_batch_size": 128,
+    "sft_lr": 0.0003,
+    "sft_eval_every": 50,
+    "num_envs": 16,
+    "rollout_steps": 32,
+    "ppo_updates": 40,
+    "ppo_epochs": 4,
+    "ppo_batch_size": 128,
+    "ppo_lr": 1e-05,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_epsilon": 0.2,
+    "value_clip": 0.2,
+    "vf_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.03,
+    "calibration_coef": 0.5,
+    "risk_coef": 0.5,
+    "risk_threshold": 0.5,
+    "ppo_log_every": 10,
+    "eval_seed": 8091,
+    "eval_episodes": 64,
+    "eval_batch_size": 32,
+    "experiment_seeds": [
+      17
+    ]
+  },
+  "generated_episodes": {
+    "episodes": 64,
+    "success_rate": 0.875,
+    "success_rate_wilson95": [
+      0.7722521366978408,
+      0.9352783460737919
+    ],
+    "mean_return": 0.12966406249999995,
+    "mean_steps": 7.0,
+    "collision_rate": 0.47098214285714285,
+    "spl": 0.853578629032258,
+    "noul_brier": 0.1299850564978663,
+    "noul_ece": 0.12916111387312418
+  },
+  "public_expert_states": {
+    "states": 252,
+    "choice_accuracy": 0.873015873015873,
+    "risk_accuracy": 0.7688492063492064,
+    "reachability_brier": 0.0889688936044892,
+    "reachability_ece": 0.059710686353759625
+  },
+  "public_episodes": {
+    "episodes": 192,
+    "success_rate": 0.7864583333333334,
+    "success_rate_wilson95": [
+      0.7231686554853292,
+      0.8385097621746573
+    ],
+    "mean_return": -0.20944498697916689,
+    "mean_steps": 8.973958333333334,
+    "collision_rate": 0.4788160185722577,
+    "spl": 0.7651685707885304,
+    "noul_brier": 0.1927114151663377,
+    "noul_ece": 0.17964638112850176
+  },
+  "public_episodes_by_size": {
+    "4": {
+      "episodes": 180,
+      "success_rate": 0.8333333333333334,
+      "success_rate_wilson95": [
+        0.7720468899777125,
+        0.8806889434789155
+      ],
+      "mean_return": 0.11365277777777767,
+      "mean_steps": 7.6,
+      "collision_rate": 0.4027777777777778,
+      "spl": 0.8106242532855438,
+      "noul_brier": 0.14559581683665498,
+      "noul_ece": 0.13117359573435453
+    },
+    "8": {
+      "episodes": 12,
+      "success_rate": 0.08333333333333333,
+      "success_rate_wilson95": [
+        0.014864709450773478,
+        0.35388592179859524
+      ],
+      "mean_return": -5.055911458333335,
+      "mean_steps": 29.583333333333332,
+      "collision_rate": 0.7718309859154929,
+      "spl": 0.08333333333333333,
+      "noul_brier": 0.8994453901115781,
+      "noul_ece": 0.9067381620407104
+    }
+  }
+}

@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Success & Infeasible & Collision & Cycle & Other timeout \\
+\midrule
+SFT & 483 & 0 & 19 & 11 & 63 \\
+PPO & 546 & 0 & 1 & 8 & 21 \\
+PPO + Brier & 552 & 0 & 1 & 4 & 19 \\
+PPO + risk & 539 & 0 & 0 & 9 & 28 \\
+PPO + both & 547 & 0 & 0 & 4 & 25 \\
+\bottomrule\end{tabular}\end{adjustbox}
+\caption{Descriptive ID failure categories summed over three seeds and 192 cases per seed. Each episode is assigned to one category.}
+\label{tab:failures}
+\end{table}

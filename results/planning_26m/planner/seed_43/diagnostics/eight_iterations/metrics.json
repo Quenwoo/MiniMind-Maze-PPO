@@ -1,0 +1,18 @@
+{
+  "mode": "eight_iterations",
+  "iterations": 8,
+  "generated_episodes": {
+    "episodes": 192,
+    "success_rate": 0.4947916666666667,
+    "success_rate_wilson95": [
+      0.4248692545478394,
+      0.5649184105856153
+    ],
+    "mean_return": -0.4805774739583333,
+    "mean_steps": 67.80729166666667,
+    "collision_rate": 0.0,
+    "spl": 0.4921787904124861,
+    "noul_brier": 0.5049044589971734,
+    "noul_ece": 0.5047898177678387
+  }
+}

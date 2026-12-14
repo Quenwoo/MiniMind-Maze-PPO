@@ -1,0 +1,5 @@
+{
+  "repository": "https://github.com/TianyuCodings/NanoJev",
+  "revision": "45b629283ddeb3b3784806f352bbf5e97f71dd40",
+  "usage": "README/LICENSE reference and pinned public data provenance; environment and training are independently implemented."
+}

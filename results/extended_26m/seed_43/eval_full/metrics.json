@@ -1,0 +1,187 @@
+{
+  "checkpoint": "runs/extended_26m/seed_43/full/last.pt",
+  "variant": "full",
+  "split": "test",
+  "eval_seed": 91281,
+  "config": {
+    "model": "26m",
+    "max_size": 16,
+    "seed": 43,
+    "threads": 4,
+    "max_steps": 128,
+    "training_sizes": [
+      4,
+      8,
+      16
+    ],
+    "wall_fraction": 0.25,
+    "public_maze_fraction": 0.5,
+    "shaping_coef": 0.2,
+    "sft_steps": 800,
+    "sft_batch_size": 128,
+    "sft_lr": 0.0001,
+    "sft_eval_every": 100,
+    "num_envs": 16,
+    "rollout_steps": 32,
+    "ppo_updates": 60,
+    "ppo_epochs": 4,
+    "ppo_batch_size": 128,
+    "ppo_lr": 1e-05,
+    "gamma": 0.995,
+    "gae_lambda": 0.95,
+    "clip_epsilon": 0.2,
+    "value_clip": 0.2,
+    "vf_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.03,
+    "calibration_coef": 0.2,
+    "risk_coef": 0.5,
+    "risk_threshold": 0.5,
+    "ppo_log_every": 10,
+    "eval_seed": 91281,
+    "eval_episodes": 192,
+    "eval_batch_size": 32,
+    "experiment_seeds": [
+      17,
+      29,
+      43
+    ],
+    "encoding": "local",
+    "attention_style": "minimind2",
+    "backbone_weights": "data/pretrained/minimind2-small.safetensors",
+    "balanced_cohorts": true,
+    "augment_positions": 64,
+    "balance_sft_sizes": true,
+    "balance_training_sizes": true,
+    "memory_coef": 1.5,
+    "bootstrap_time_limits": false,
+    "eval_splits": [
+      "test",
+      "ood"
+    ]
+  },
+  "generated_episodes": {
+    "episodes": 192,
+    "success_rate": 0.9583333333333334,
+    "success_rate_wilson95": [
+      0.9199471090362051,
+      0.9787383592197733
+    ],
+    "mean_return": 0.7837464192708333,
+    "mean_steps": 18.286458333333332,
+    "collision_rate": 0.0,
+    "spl": 0.8093670274507615,
+    "noul_brier": 0.044701159989785744,
+    "noul_ece": 0.0480628255754709
+  },
+  "generated_episodes_by_size": {
+    "4": {
+      "episodes": 64,
+      "success_rate": 1.0,
+      "success_rate_wilson95": [
+        0.9433739770288436,
+        1.0
+      ],
+      "mean_return": 1.10038671875,
+      "mean_steps": 3.40625,
+      "collision_rate": 0.0,
+      "spl": 0.9707195378151261,
+      "noul_brier": 0.00955767438216848,
+      "noul_ece": 0.06256179511547086
+    },
+    "8": {
+      "episodes": 64,
+      "success_rate": 0.953125,
+      "success_rate_wilson95": [
+        0.8710013921145747,
+        0.9839312745678148
+      ],
+      "mean_return": 0.7770371093749999,
+      "mean_steps": 18.984375,
+      "collision_rate": 0.0,
+      "spl": 0.7790873702148957,
+      "noul_brier": 0.04668030641419002,
+      "noul_ece": 0.0423990311101079
+    },
+    "16": {
+      "episodes": 64,
+      "success_rate": 0.921875,
+      "success_rate_wilson95": [
+        0.8298024712135222,
+        0.9661693219045645
+      ],
+      "mean_return": 0.4738154296875,
+      "mean_steps": 32.46875,
+      "collision_rate": 0.0,
+      "spl": 0.6782941743222625,
+      "noul_brier": 0.07786549917299873,
+      "noul_ece": 0.07613279949873686
+    }
+  },
+  "public_expert_states": {
+    "states": 268,
+    "choice_accuracy": 0.9552238805970149,
+    "risk_accuracy": 0.9039179104477612,
+    "reachability_brier": 0.17364999079469107,
+    "reachability_ece": 0.1421051948372997
+  },
+  "public_episodes": {
+    "episodes": 208,
+    "success_rate": 0.9663461538461539,
+    "success_rate_wilson95": [
+      0.932174138958779,
+      0.9836044427739874
+    ],
+    "mean_return": 0.9866304086538462,
+    "mean_steps": 8.51923076923077,
+    "collision_rate": 0.0,
+    "spl": 0.9286226382946079,
+    "noul_brier": 0.043590353015612794,
+    "noul_ece": 0.06140918227342456
+  },
+  "public_episodes_by_size": {
+    "4": {
+      "episodes": 180,
+      "success_rate": 1.0,
+      "success_rate_wilson95": [
+        0.9791037501849418,
+        1.0
+      ],
+      "mean_return": 1.0962902777777779,
+      "mean_steps": 3.0166666666666666,
+      "collision_rate": 0.0,
+      "spl": 0.9758466569741079,
+      "noul_brier": 0.01173668690458158,
+      "noul_ece": 0.07321487168471015
+    },
+    "8": {
+      "episodes": 12,
+      "success_rate": 1.0,
+      "success_rate_wilson95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "mean_return": 1.0105625,
+      "mean_steps": 11.166666666666666,
+      "collision_rate": 0.0,
+      "spl": 0.8345188861317894,
+      "noul_brier": 6.0732550542397234e-05,
+      "noul_ece": 0.004993657271067264
+    },
+    "16": {
+      "episodes": 16,
+      "success_rate": 0.5625,
+      "success_rate_wilson95": [
+        0.33178195606776517,
+        0.7690163666481448
+      ],
+      "mean_return": -0.26499218750000014,
+      "mean_steps": 68.4375,
+      "collision_rate": 0.0,
+      "spl": 0.46793024227234753,
+      "noul_brier": 0.43459131211351676,
+      "noul_ece": 0.4345468692481518
+    }
+  }
+}

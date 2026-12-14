@@ -1,0 +1,137 @@
+{
+  "sft": {
+    "seeds": 1,
+    "success_rate": {
+      "mean": 0.875,
+      "std": null
+    },
+    "mean_return": {
+      "mean": 0.12966406249999995,
+      "std": null
+    },
+    "collision_rate": {
+      "mean": 0.47098214285714285,
+      "std": null
+    },
+    "spl": {
+      "mean": 0.853578629032258,
+      "std": null
+    },
+    "noul_brier": {
+      "mean": 0.1299850564978663,
+      "std": null
+    },
+    "noul_ece": {
+      "mean": 0.12916111387312418,
+      "std": null
+    }
+  },
+  "ppo": {
+    "seeds": 1,
+    "success_rate": {
+      "mean": 0.90625,
+      "std": null
+    },
+    "mean_return": {
+      "mean": 0.3692753906249999,
+      "std": null
+    },
+    "collision_rate": {
+      "mean": 0.3583535108958838,
+      "std": null
+    },
+    "spl": {
+      "mean": 0.8776521697388633,
+      "std": null
+    },
+    "noul_brier": {
+      "mean": 0.07947084144386903,
+      "std": null
+    },
+    "noul_ece": {
+      "mean": 0.0694175730459393,
+      "std": null
+    }
+  },
+  "calibration": {
+    "seeds": 1,
+    "success_rate": {
+      "mean": 0.90625,
+      "std": null
+    },
+    "mean_return": {
+      "mean": 0.624431640625,
+      "std": null
+    },
+    "collision_rate": {
+      "mean": 0.19505494505494506,
+      "std": null
+    },
+    "spl": {
+      "mean": 0.9017857142857143,
+      "std": null
+    },
+    "noul_brier": {
+      "mean": 0.0836702791968954,
+      "std": null
+    },
+    "noul_ece": {
+      "mean": 0.07095579244196415,
+      "std": null
+    }
+  },
+  "risk": {
+    "seeds": 1,
+    "success_rate": {
+      "mean": 0.9375,
+      "std": null
+    },
+    "mean_return": {
+      "mean": 0.7027050781249999,
+      "std": null
+    },
+    "collision_rate": {
+      "mean": 0.20064724919093851,
+      "std": null
+    },
+    "spl": {
+      "mean": 0.9296875,
+      "std": null
+    },
+    "noul_brier": {
+      "mean": 0.04902115465253598,
+      "std": null
+    },
+    "noul_ece": {
+      "mean": 0.041315307840704925,
+      "std": null
+    }
+  },
+  "full": {
+    "seeds": 1,
+    "success_rate": {
+      "mean": 0.921875,
+      "std": null
+    },
+    "mean_return": {
+      "mean": 0.661453125,
+      "std": null
+    },
+    "collision_rate": {
+      "mean": 0.18055555555555555,
+      "std": null
+    },
+    "spl": {
+      "mean": 0.9027873168498168,
+      "std": null
+    },
+    "noul_brier": {
+      "mean": 0.05934002444828386,
+      "std": null
+    },
+    "noul_ece": {
+      "mean": 0.05045215087011466,
+      "std": null
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "dataset": "C-Tianyu/NanoJev-Data",
+  "revision": "7afc5257c0f3ff0ba08512729888a51d94b40e7e",
+  "files": {
+    "games_v4/data/scaled_games_v4b/policy/calibration.jsonl": {
+      "sha256": "c2b279ecd835068c20bc328c34bca970feee1e8afab67b1f7dea0c201f0d824f",
+      "git_blob_sha1": "7388202b435d907514bbb07963043b23c7390d1e",
+      "bytes": 584303
+    },
+    "games_v4/data/scaled_games_v4b/policy/dev.jsonl": {
+      "sha256": "5e34f86e60dffce37d9454c4ffb978c987ba8467de35c5f79dab99bdb24f3d6b",
+      "git_blob_sha1": "cb88a7a2761e3ff53c74a7935db32224a175c445",
+      "bytes": 601279
+    },
+    "games_v4/data/scaled_games_v4b/policy/ood.jsonl": {
+      "sha256": "ac4ea92590a95f40cd2134ad64f450c369601745b36d91ebf5692d9f39ea3135",
+      "git_blob_sha1": "1b7df3ceea8e455d8e71134ee9d77b31ff3519de",
+      "bytes": 375280
+    },
+    "games_v4/data/scaled_games_v4b/policy/test.jsonl": {
+      "sha256": "54e573515e5d1e2c55308763a857d9bb46f2c02b2cbd23e50a4544587a69501c",
+      "git_blob_sha1": "5199304dd98a51f76f42a66438775f6ee521c513",
+      "bytes": 569530
+    },
+    "games_v4/data/scaled_games_v4b/policy/train.jsonl": {
+      "sha256": "af6065315d383bce2f137b3095cc9912aafe1edf0a3ee7c119c9b7af4a0ac399",
+      "git_blob_sha1": "45b4440c9d479fdfeb85aa3cb4eb3a5a70f940c0",
+      "bytes": 1776280
+    },
+    "stage2/calibration.jsonl": {
+      "sha256": "def5c0f9b58d18b47db20d119f9a7f963706449cbc44caf286c90e7e1ce00353",
+      "git_blob_sha1": "b86e4af42b6e267613a02f2e56f174d359478368",
+      "bytes": 322086
+    },
+    "stage2/dev.jsonl": {
+      "sha256": "e7fb075f4d5a27f2c7675dabd6404c1b0faff4d8615a18b5ac1f3a74ca1ff760",
+      "git_blob_sha1": "f597aca548c7a816e0e23b12f9a1cbcb913ef727",
+      "bytes": 320394
+    },
+    "stage2/ood.jsonl": {
+      "sha256": "1f92bdc8f6aed81dde79cf4a4ab1baeda0977c136035f57c51a0650d600900ea",
+      "git_blob_sha1": "82a724650b5cbdd78c8f37fcbd4089f4c4b09067",
+      "bytes": 339293
+    },
+    "stage2/test.jsonl": {
+      "sha256": "f6f2746790706b4fa8d976dd9d9d2d87c56918f18d199f14b38970ec92c899b3",
+      "git_blob_sha1": "3f7e4d85038eee2e1b60e2ff9d79d8f55ce06066",
+      "bytes": 639652
+    },
+    "stage2/train.jsonl": {
+      "sha256": "3586b2c544e04ac4f45d3aef25be1d663d872b3b636bf91e70e20f40fac4a5d2",
+      "git_blob_sha1": "ca04bb76bc474036b9c7aaaa2f0a3725e64b1b33",
+      "bytes": 8628938
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "variants": [
+    "sft",
+    "ppo",
+    "calibration",
+    "risk",
+    "full"
+  ],
+  "primary_contrast": "planner full minus matched memory-free local PPO",
+  "primary_metric": "generated episode success rate",
+  "selection": "SFT by public dev loss; PPO fixed final update; no test-based tuning",
+  "budget_environment_steps_per_ppo_arm": 3072,
+  "source_sha256": {
+    "maze_rl/__init__.py": "8410782fff9b66c5a90b906039d19daf362631a2a6442ce3708fdac3d1de7470",
+    "maze_rl/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "maze_rl/analysis.py": "37eab3969bff0e966417149de7d5c77d36822f8bebbc29fd8d635c8f83add047",
+    "maze_rl/cli.py": "5b8c9bcdba437c426ca3b0c899f30a808f4763104852f51629e700465d447f46",
+    "maze_rl/data.py": "c365d75ebb5b39fcc99118d35c9a7129f490420b0805878a595ab0aa83a67099",
+    "maze_rl/env.py": "517c8a8a78809325463685b14e378c3bb6d2f1a3997b1c2a1c226d1553ea9c51",
+    "maze_rl/evaluate.py": "adccbcaaa7c0c96a1de49b7fee0107d904d2bcd02f6af911c43d0d02448d97bd",
+    "maze_rl/experiments.py": "8df356bd44efdf2ae3c077a8286f71203921c5dce2a77532cca86ae99f8c11dd",
+    "maze_rl/model.py": "bee415e0ff0ee5fb1e53087a7cb8fe65dcf730b800ab1f6f0a79a3abfb91dd16",
+    "maze_rl/planner.py": "384c63dea2dea827120e033170246a2505bfacb0fa40aaf3500057c806f3da96",
+    "maze_rl/ppo.py": "9d4fc95a3aa2a1ce98b3006b42516927a79d5914f5a116c2d35e600c2f6175bc",
+    "maze_rl/pretrained.py": "da3ff69ae0e3bb3d96a4d07cded79942473e5490e1826dbfdff7ab660c3b2eca",
+    "maze_rl/sft.py": "bf677d16c7d0d730f8e826737dbbbeb77c261f2c658ff3c4b1f413fc7ce19ce7",
+    "maze_rl/utils.py": "9bb2e019155042f02980099bbd9dd3f5f9818a30dda252d86f7c23be725cf94d"
+  },
+  "primary_within_architecture_contrast": "planner full minus planner PPO",
+  "secondary_contrasts": [
+    "planner full minus local full",
+    "full with 128 iterations minus same full checkpoint with 1 / 8 iterations"
+  ],
+  "memory_protocol": "zero external visit penalty; visit/attempt input tokens fixed to zero in planner; controls zero history in collection and evaluation",
+  "interpretation": "Full-map availability and recurrent planning architecture change together in local/planner comparison; cannot attribute that contrast to Brier/risk alone. Within-planner comparison isolates Brier+risk but may encounter a ceiling.",
+  "pilot": "dev only, 48 maps; no test tuning; official-weight pilot reached 100% dev success so ceiling is anticipated, not resolved by choosing an easier baseline"
+}

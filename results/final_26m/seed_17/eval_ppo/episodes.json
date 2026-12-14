@@ -1,0 +1,5481 @@
+[
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ]
+      ],
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "4818a9a2c12495d098d81b22ca45f85e27846fe266f97afb5c239144309686d4",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9934237003326416,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "5df5bd435db3430b8b2c41c645e92ba6bb8827870bb2a89337730ae15e47fc61",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9969586133956909,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "47e920f1ca61e7022633868e48314e17052894f19856e6493b7a124e7261b3f5",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9954236149787903,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "15229f1d4fc1c92aeb6f656d916b508f166719c1f859b766877a92604f0cade1",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9961352348327637,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "69f180a29f21bc286741aa5b26605767978d3c21ceb3d0a73d2ea75052f5f5f3",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9962565898895264,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        2,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "c8cc76a5f89ffbba03ca5b64b6caa4e7601b814b34aaee9b49ff2f66ffa9311e",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9583120942115784,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "f219f4b62f4cf0246c3b6101de9ee1254175b0f99837587cd3619771af4431d4",
+    "success": false,
+    "steps": 32,
+    "return": -7.020000000000004,
+    "collisions": 32,
+    "initial_noul": 0.9898104667663574,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 0.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "ca6770ecbb330350ab9372ccea3e2cfff04aa482b2a56efb3a9a88de74bfe027",
+    "success": true,
+    "steps": 5,
+    "return": 0.98375,
+    "collisions": 0,
+    "initial_noul": 0.9909662008285522,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "59076bf4fd1cbc1b16fb254751ebe60d5f2342643e1bc36b4b4d6ff1330acb97",
+    "success": true,
+    "steps": 5,
+    "return": 0.98375,
+    "collisions": 0,
+    "initial_noul": 0.904306948184967,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "2012414706edf2324402e37e10b96639997797cefee7411144b2eb17d1997fd5",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9922370314598083,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        2,
+        1
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "9f3d368db37bc786580253b43f5393b541a9465a69b976d9bc3c52617f8a9b74",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9950757622718811,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        2,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "cd9625ff103df13179771938db97b20aacb1198f2bb2db3f2a5512af40afd18b",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9947766065597534,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          2,
+          3
+        ]
+      ],
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "619120122fd66f4477f32f28544fc25827e15c3628ce4b33f5ff313679d936d9",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9911450743675232,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          2,
+          3
+        ]
+      ],
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        1,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "ea24c7ca991b1b1475fda73c962345f2fb2fe69f452b55779e433d862bb4927e",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9687826037406921,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "0a16d920054c558cf460925da4ffa68ad4f261fdeeb3fa917c225ab765572d35",
+    "success": false,
+    "steps": 32,
+    "return": -6.624125,
+    "collisions": 30,
+    "initial_noul": 0.9944686889648438,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 0.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "0d69cfb8c1c848810042cc50786b4957a0abd698c1290bd132ecdc52780d21ab",
+    "success": false,
+    "steps": 32,
+    "return": -7.024,
+    "collisions": 32,
+    "initial_noul": 0.9903675317764282,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 0.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        2,
+        1
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "7c1556fb8042ce03111769f0217e29d7fec389d30c121ba4640477e402ffbc31",
+    "success": true,
+    "steps": 31,
+    "return": -4.504374999999999,
+    "collisions": 25,
+    "initial_noul": 0.9971464276313782,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 6,
+    "spl": 0.1935483870967742
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "a57e12be92cdec6c890ecd821ce7fcd65f1c917d71ab53bc6b1e1e494bb57bb9",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9795380234718323,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "2ac3cc59f01aad9b568e4022b45ca9160b821833ea95edf222f006c8918e1e62",
+    "success": false,
+    "steps": 32,
+    "return": -0.601,
+    "collisions": 0,
+    "initial_noul": 0.9851630330085754,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 0.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        2,
+        1
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "4f302b84c92823f235c8bc7c89b0e14ee7b4f4252b0514ee078fd72b192023b7",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9977558255195618,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "start": [
+        2,
+        1
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "2a80e3e878c68a41ce4d6b25b09fac5456687e359b48959468a76227343f93bd",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9901143312454224,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "580e0e9ab8f8554fbe26cf96921ccfbdebb8aae22007a2c6a0403eeae41a01cc",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.987051248550415,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "4f2968c6d908417abed737898cbedcea96ff23322bba2e48ffc70aefa292dd2d",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9987358450889587,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "8a0b0b8bf34f5ccfc06dfbcd30c4b94f4433a761b92afc902ebbd4bbd3f70243",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.991177499294281,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "2354ce367c626e6b3e4984a5907506be7b8789488e8a3ccb6e2faabdc3ce418f",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9910878539085388,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "3b5de1c2ac757185dcb09be666836641eb0423a0e2747d53f67f4b2abd0619ac",
+    "success": true,
+    "steps": 5,
+    "return": 0.98375,
+    "collisions": 0,
+    "initial_noul": 0.9866437315940857,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        1,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "397109e04651efce8d59d5c66503bfbce5a630b2aa8f30ac849ffbebd9eb8fcb",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9974219799041748,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "0562715d78c162fb31732873e78813eb1bb178b294abfb36626f13474343bd51",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.99607253074646,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        3,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "7acaf5f986f8e24850a3450ae8ad11c75def1755a590f4f224671505df273723",
+    "success": true,
+    "steps": 5,
+    "return": 0.98375,
+    "collisions": 0,
+    "initial_noul": 0.9898802042007446,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        2,
+        1
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "ae09d89f5bc1058493ba51ffd408d0dd785e7c02dd5f087c455d84fc26b69117",
+    "success": false,
+    "steps": 32,
+    "return": -0.6179999999999998,
+    "collisions": 0,
+    "initial_noul": 0.38748255372047424,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 6,
+    "spl": 0.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        3,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "b2ce0288917fb21ce2eabe81b4118cb84dc26e8fae254605500e06fac84e505a",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9988136291503906,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        3,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "6e14a33530eab41b584d369bbb891f4d2c17f9f9db452f2092197b490d644017",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9952900409698486,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "5d5915fd1454a6828676da8b88223f67221d21260802a731ae192b1665ba528e",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9979835748672485,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "bba95e32aae75c2f3ec4ef099fa975dfa4bb58f9a09503c54d78815c83c419e8",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9961147308349609,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "9c88eeae630554093f2327b276d520c2b459b5cd10029c3442dbd0ba624f7265",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9539489150047302,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "156122dfba4c9de3874f9ca5164f4da135e26194cab7d51cddada45eac99fc2c",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9890815019607544,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "aaedde4135aa0c98e7806508f66c9d83a333035b706728d3d95674538d38c5b3",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9971408843994141,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        2,
+        1
+      ],
+      "goal": [
+        1,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "eb77d93269640722fb4b6cd4e8c60026ae250096a1baa4fe374c986178296e5a",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9927338361740112,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "07c29aea210bda90ba96acfcf414deccfba18313b8d5ae13a87750f88d243d06",
+    "success": true,
+    "steps": 6,
+    "return": 0.9768749999999999,
+    "collisions": 0,
+    "initial_noul": 0.9907838106155396,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 6,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "adf53549518390374315efa5eb9bb738f958eadda5a17a4da7921545d77ca4d5",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9765577912330627,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "6d0b484b9389847de7fe7fd6f1091bc187595f1f46f8eea4dc5e2219d3897b01",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9788274765014648,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "29be78f436479dcd6e7f6008148f95f4d5e834e4bb6ed687276f1cb8319195ec",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9958248138427734,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        3,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "9c3d45ea76749fc8597d5da7cf94ed0c5a8468bab8ba09b156371f452d9fbf9f",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9988920092582703,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "e33cf14efb9db334765c9aa91bf05c566633747a0373e7fd55fa29542407b0a2",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9928275942802429,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "b8f0e16a43b6be0c108706c83b2cb124edce4aa8dd63f0601b15ffe8af008127",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.9873633980751038,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "7dcec9b2bd99f173e5623acf45c3740c666211559dee6ef0359da8a5ff3de264",
+    "success": true,
+    "steps": 4,
+    "return": 0.9907499999999999,
+    "collisions": 0,
+    "initial_noul": 0.9184092879295349,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          3
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        2,
+        1
+      ],
+      "goal": [
+        2,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "084ccf0066544b2d9a8a0346e12c852e964832555576401d2f3eaaaccaa97948",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9939987659454346,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          1
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        3,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "81065f8bc0cc3e5b75ae43b6af977688e4f063e0beaa02920ad983944985d816",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9992941617965698,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        0,
+        0
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "7bf5cd1e42d741652d85a0a7af56a0861d572e0a0b752820af7d39cd553bd12d",
+    "success": false,
+    "steps": 32,
+    "return": -6.216249999999999,
+    "collisions": 28,
+    "initial_noul": 0.9867495894432068,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 6,
+    "spl": 0.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "efa9c7bc5a2d7cb787ee43a9c45b86fb50d6ccc49af860c3629cebe40ae92ee4",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9915376901626587,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "0faa40bf935c2cca0fc69ca3568239b760565f657e8ec0d1096da75006f3f01c",
+    "success": true,
+    "steps": 6,
+    "return": 0.76425,
+    "collisions": 1,
+    "initial_noul": 0.99637371301651,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 0.8333333333333334
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        3,
+        3
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "7e0fde41a5f9bc87d7410d1954546535b38fdf2c133d366139134f8c29485f81",
+    "success": true,
+    "steps": 5,
+    "return": 0.98375,
+    "collisions": 0,
+    "initial_noul": 0.9259073734283447,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          3
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "b94a8f139f8263ac94f7d502e95d14232986f5185e92b45417a8ca7bff2308f9",
+    "success": true,
+    "steps": 5,
+    "return": 0.98375,
+    "collisions": 0,
+    "initial_noul": 0.9968616962432861,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          0,
+          2
+        ],
+        "action": "east"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "9fd9b1c749e1473108dcde0f5fb8bd78d4cd38742e5e30b31c6031a5fce23312",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9933546781539917,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        3
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "29861fd858b739971d1487964cd86d67e27cc0dc6ca8abc9cb874d7c40cbcd78",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9844046235084534,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        1,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "83bf5c6679dbdabb6f0bd702236f75ff8fc7b93efcb4fa183511c9d663dfcce4",
+    "success": true,
+    "steps": 28,
+    "return": 0.5215000000000001,
+    "collisions": 0,
+    "initial_noul": 0.9319368600845337,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 4,
+    "spl": 0.14285714285714285
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "babac6cc2a0f44007d9fb404365da112e19793608818589be2144d01e7c219e0",
+    "success": true,
+    "steps": 6,
+    "return": 0.9768749999999999,
+    "collisions": 0,
+    "initial_noul": 0.9935384392738342,
+    "trajectory": [
+      {
+        "position": [
+          0,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          2,
+          3
+        ],
+        "action": "south"
+      },
+      {
+        "position": [
+          3,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 6,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "source": "generated"
+    },
+    "group": "286d0665c34ac462aec4b4e25be7122fa85a5f74fe5a9abba94c5bd80b3b7cf9",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9869520664215088,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          3
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        1,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "1492a397258ab1815437cbfa0f864c14d109a176c16181c885e3ea6d964d0550",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9922690987586975,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "source": "generated"
+    },
+    "group": "dd9606d357373abca3e7e859c48e6c12f6d57de6109ec8d4ffdc2168c887d6a5",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.997435986995697,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          0
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        3,
+        3
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "e9218d9f2434b84f5041aa0dd8e867967246e6e6b5968e3f6036c979167a857c",
+    "success": true,
+    "steps": 5,
+    "return": 0.98375,
+    "collisions": 0,
+    "initial_noul": 0.9134827256202698,
+    "trajectory": [
+      {
+        "position": [
+          3,
+          3
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          3,
+          2
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          2,
+          2
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "action": "west"
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 5,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "902d6c57b8d781acd22580a78aee48070781fd736665c69c9bd972a18a7389ca",
+    "success": true,
+    "steps": 1,
+    "return": 1.0125,
+    "collisions": 0,
+    "initial_noul": 0.9889937043190002,
+    "trajectory": [
+      {
+        "position": [
+          2,
+          0
+        ],
+        "action": "north"
+      }
+    ],
+    "shortest_path": 1,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        2,
+        2
+      ],
+      "source": "generated"
+    },
+    "group": "584c055f6f445257bc523a9d01f7ba396544c00f76a333c368ca84454007b309",
+    "success": true,
+    "steps": 3,
+    "return": 0.997875,
+    "collisions": 0,
+    "initial_noul": 0.9930791258811951,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          0
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "east"
+      },
+      {
+        "position": [
+          1,
+          2
+        ],
+        "action": "south"
+      }
+    ],
+    "shortest_path": 3,
+    "spl": 1.0
+  },
+  {
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "source": "generated"
+    },
+    "group": "209282884b1d37b6603f94e5842f4e1613c93e4e5a7272cb7f5089323c7072f8",
+    "success": true,
+    "steps": 2,
+    "return": 1.005125,
+    "collisions": 0,
+    "initial_noul": 0.992243230342865,
+    "trajectory": [
+      {
+        "position": [
+          1,
+          1
+        ],
+        "action": "north"
+      },
+      {
+        "position": [
+          0,
+          1
+        ],
+        "action": "west"
+      }
+    ],
+    "shortest_path": 2,
+    "spl": 1.0
+  }
+]

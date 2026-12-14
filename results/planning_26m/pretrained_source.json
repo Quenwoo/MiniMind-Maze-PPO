@@ -1,0 +1,7 @@
+{
+  "repository": "jingyaogong/MiniMind2-Small",
+  "revision": "8c0c0de640cd532fee03d329b95a58c56591b5bc",
+  "sha256": "83bfe6f127c98120a3410aab65eee3b66b8301ac352c20b7efd5e2eb688f6d85",
+  "bytes": 51667832,
+  "file": "model.safetensors"
+}

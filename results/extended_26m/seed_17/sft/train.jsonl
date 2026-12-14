@@ -1,0 +1,8 @@
+{"step": 100, "train_loss": 0.6719787120819092, "dev_loss": 0.9398156780945627, "elapsed_seconds": 9.379270926117897}
+{"step": 200, "train_loss": 0.6289482712745667, "dev_loss": 0.8408543373409071, "elapsed_seconds": 18.229612834751606}
+{"step": 300, "train_loss": 0.4431940019130707, "dev_loss": 0.9158045618157638, "elapsed_seconds": 26.984205186367035}
+{"step": 400, "train_loss": 0.4018273651599884, "dev_loss": 0.8962531968166954, "elapsed_seconds": 35.45982639491558}
+{"step": 500, "train_loss": 0.4167492091655731, "dev_loss": 0.9519548855329815, "elapsed_seconds": 43.98282581567764}
+{"step": 600, "train_loss": 0.3436351418495178, "dev_loss": 1.0092094760192067, "elapsed_seconds": 52.646566078066826}
+{"step": 700, "train_loss": 0.33582189679145813, "dev_loss": 0.9285013424722772, "elapsed_seconds": 61.193984389305115}
+{"step": 800, "train_loss": 0.2721925377845764, "dev_loss": 0.9072633730737787, "elapsed_seconds": 69.69208662211895}

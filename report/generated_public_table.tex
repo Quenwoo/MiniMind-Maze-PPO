@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrr}
+\toprule
+Method & Public 4x4 (\%) & Public 8x8 (\%) & Public 16x16 (\%) \\
+\midrule
+SFT & $100.00 \pm 0.00$ & $100.00 \pm 0.00$ & $50.00 \pm 12.50$ \\
+PPO & $100.00 \pm 0.00$ & $100.00 \pm 0.00$ & $45.83 \pm 9.55$ \\
+PPO + Brier & $100.00 \pm 0.00$ & $100.00 \pm 0.00$ & $56.25 \pm 6.25$ \\
+PPO + risk & $100.00 \pm 0.00$ & $100.00 \pm 0.00$ & $52.08 \pm 3.61$ \\
+PPO + both & $100.00 \pm 0.00$ & $100.00 \pm 0.00$ & $50.00 \pm 6.25$ \\
+\bottomrule\end{tabular}\end{adjustbox}
+\caption{Closed-loop success on held-out public starts, kept separate from generated maps.}
+\label{tab:public}
+\end{table}

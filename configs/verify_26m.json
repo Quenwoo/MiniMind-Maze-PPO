@@ -1,0 +1,8 @@
+{
+  "model": "26m",
+  "sft_steps": 300,
+  "sft_eval_every": 50,
+  "ppo_updates": 40,
+  "eval_episodes": 64,
+  "experiment_seeds": [17]
+}

@@ -1,0 +1,159 @@
+{
+  "checkpoint": "runs/extended_26m/seed_29/ppo/last.pt",
+  "variant": "ppo",
+  "split": "ood",
+  "eval_seed": 91281,
+  "config": {
+    "model": "26m",
+    "max_size": 16,
+    "seed": 29,
+    "threads": 4,
+    "max_steps": 128,
+    "training_sizes": [
+      4,
+      8,
+      16
+    ],
+    "wall_fraction": 0.25,
+    "public_maze_fraction": 0.5,
+    "shaping_coef": 0.2,
+    "sft_steps": 800,
+    "sft_batch_size": 128,
+    "sft_lr": 0.0001,
+    "sft_eval_every": 100,
+    "num_envs": 16,
+    "rollout_steps": 32,
+    "ppo_updates": 60,
+    "ppo_epochs": 4,
+    "ppo_batch_size": 128,
+    "ppo_lr": 1e-05,
+    "gamma": 0.995,
+    "gae_lambda": 0.95,
+    "clip_epsilon": 0.2,
+    "value_clip": 0.2,
+    "vf_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.03,
+    "calibration_coef": 0.2,
+    "risk_coef": 0.5,
+    "risk_threshold": 0.5,
+    "ppo_log_every": 10,
+    "eval_seed": 91281,
+    "eval_episodes": 192,
+    "eval_batch_size": 32,
+    "experiment_seeds": [
+      17,
+      29,
+      43
+    ],
+    "encoding": "local",
+    "attention_style": "minimind2",
+    "backbone_weights": "data/pretrained/minimind2-small.safetensors",
+    "balanced_cohorts": true,
+    "augment_positions": 64,
+    "balance_sft_sizes": true,
+    "balance_training_sizes": true,
+    "memory_coef": 1.5,
+    "bootstrap_time_limits": false,
+    "eval_splits": [
+      "test",
+      "ood"
+    ]
+  },
+  "generated_episodes": {
+    "episodes": 192,
+    "success_rate": 0.9270833333333334,
+    "success_rate_wilson95": [
+      0.8813398026690954,
+      0.9560716563876116
+    ],
+    "mean_return": 0.6727486979166667,
+    "mean_steps": 19.796875,
+    "collision_rate": 0.011049723756906077,
+    "spl": 0.7725835585519282,
+    "noul_brier": 0.10097275582897187,
+    "noul_ece": 0.13898504991084337
+  },
+  "generated_episodes_by_size": {
+    "4": {
+      "episodes": 64,
+      "success_rate": 1.0,
+      "success_rate_wilson95": [
+        0.9433739770288436,
+        1.0
+      ],
+      "mean_return": 1.10242578125,
+      "mean_steps": 3.171875,
+      "collision_rate": 0.0,
+      "spl": 0.9764103084415584,
+      "noul_brier": 0.08509821855235822,
+      "noul_ece": 0.2360091032460332
+    },
+    "8": {
+      "episodes": 64,
+      "success_rate": 0.984375,
+      "success_rate_wilson95": [
+        0.9166570109970937,
+        0.9972365292495986
+      ],
+      "mean_return": 0.8912304687499999,
+      "mean_steps": 13.28125,
+      "collision_rate": 0.0,
+      "spl": 0.7472347672406563,
+      "noul_brier": 0.015490005207290991,
+      "noul_ece": 0.011275614611804485
+    },
+    "16": {
+      "episodes": 64,
+      "success_rate": 0.796875,
+      "success_rate_wilson95": [
+        0.6828613244878341,
+        0.8772669743730419
+      ],
+      "mean_return": 0.02458984375000016,
+      "mean_steps": 42.9375,
+      "collision_rate": 0.015283842794759825,
+      "spl": 0.5941055999735696,
+      "noul_brier": 0.20233004372726643,
+      "noul_ece": 0.2006502179428935
+    }
+  },
+  "public_expert_states": {
+    "states": 120,
+    "choice_accuracy": 0.8666666666666667,
+    "risk_accuracy": 0.8083333333333333,
+    "reachability_brier": 0.19336042224400213,
+    "reachability_ece": 0.1837294563651085
+  },
+  "public_episodes": {
+    "episodes": 90,
+    "success_rate": 0.9888888888888889,
+    "success_rate_wilson95": [
+      0.9397144555232022,
+      0.9980359664644876
+    ],
+    "mean_return": 0.9335314814814816,
+    "mean_steps": 11.144444444444444,
+    "collision_rate": 0.0,
+    "spl": 0.8017891272670684,
+    "noul_brier": 0.016103778785413306,
+    "noul_ece": 0.0318067835436927
+  },
+  "public_episodes_by_size": {
+    "6": {
+      "episodes": 90,
+      "success_rate": 0.9888888888888889,
+      "success_rate_wilson95": [
+        0.9397144555232022,
+        0.9980359664644876
+      ],
+      "mean_return": 0.9335314814814816,
+      "mean_steps": 11.144444444444444,
+      "collision_rate": 0.0,
+      "spl": 0.8017891272670684,
+      "noul_brier": 0.016103778785413306,
+      "noul_ece": 0.0318067835436927
+    }
+  }
+}

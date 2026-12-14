@@ -1,0 +1,13 @@
+\begin{table}[htbp]\centering\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Device & Batch & Mean batch ms & 95th pct. ms & Amortized ms/item \\
+\midrule
+CPU & 32 & 159.85 & 170.71 & 4.995 \\
+CUDA & 32 & 10.87 & 11.42 & 0.340 \\
+\bottomrule\end{tabular}\end{adjustbox}
+\caption{Resident FP32 forward and behavior-distribution timing for 38 tokens. CUDA is a Tesla V100S-PCIE-32GB. Tokenization, environment steps and model loading are excluded.}
+\label{tab:latency}
+\end{table}
+The amortized time per item is the mean batch time divided by 32. Both devices were measured on the same shared workstation.

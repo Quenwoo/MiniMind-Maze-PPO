@@ -1,0 +1,16 @@
+{
+  "model": "tiny",
+  "max_steps": 8,
+  "sft_steps": 8,
+  "sft_batch_size": 16,
+  "sft_eval_every": 4,
+  "num_envs": 2,
+  "rollout_steps": 8,
+  "ppo_updates": 2,
+  "ppo_epochs": 2,
+  "ppo_batch_size": 16,
+  "ppo_log_every": 1,
+  "eval_episodes": 8,
+  "eval_batch_size": 16,
+  "experiment_seeds": [17]
+}

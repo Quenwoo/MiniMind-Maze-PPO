@@ -1,0 +1,40 @@
+{
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "variants": [
+    "sft",
+    "ppo",
+    "calibration",
+    "risk",
+    "full"
+  ],
+  "primary_contrast": "full minus ppo",
+  "primary_metric": "generated episode success rate, averaged over training seeds",
+  "cohorts_per_split": 192,
+  "cohort_sizes": [
+    4,
+    8,
+    16
+  ],
+  "budget_environment_steps_per_ppo_arm": 30720,
+  "selection": "SFT by public dev loss; PPO fixed final update; no test-based hyperparameter selection",
+  "uncertainty": "paired hierarchical bootstrap over training seeds and frozen maze cases",
+  "pilot": "dev-only local_geometry_pilot; never reused as a main PPO initialization",
+  "source_sha256": {
+    "maze_rl/__init__.py": "8410782fff9b66c5a90b906039d19daf362631a2a6442ce3708fdac3d1de7470",
+    "maze_rl/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "maze_rl/cli.py": "5b8c9bcdba437c426ca3b0c899f30a808f4763104852f51629e700465d447f46",
+    "maze_rl/data.py": "6504c561a1042dd7e0bf6bce37b3117e5876d8917d9eb8fa07a876b927487261",
+    "maze_rl/env.py": "8d873dc420eead2a83cc43e5dfd34db121d45df35750e3d54614303874481b58",
+    "maze_rl/evaluate.py": "42f1423b59480ad10c48058fc42808c29a316b6e6562789f6fa76d5210b6d192",
+    "maze_rl/experiments.py": "8df356bd44efdf2ae3c077a8286f71203921c5dce2a77532cca86ae99f8c11dd",
+    "maze_rl/model.py": "fb2ae9267ea8bb319b3447f612988cee991a92b682a4e5a7712d9f2fd2007519",
+    "maze_rl/ppo.py": "d7c2d8918defbc51109efb089bea1d0d32b127271c8b87a3a8e6e5f33e12eb21",
+    "maze_rl/pretrained.py": "da3ff69ae0e3bb3d96a4d07cded79942473e5490e1826dbfdff7ab660c3b2eca",
+    "maze_rl/sft.py": "81fa4953912f33e2fe7613bc621223703fbc313eadddcb04ba70e59bc8275c20",
+    "maze_rl/utils.py": "007041f0ae198a5507d8cdd032a8136589a89542d65c2ff84e0ff9efae3e7e4a"
+  }
+}

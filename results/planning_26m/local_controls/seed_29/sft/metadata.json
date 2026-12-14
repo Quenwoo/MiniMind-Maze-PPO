@@ -1,0 +1,151 @@
+{
+  "config": {
+    "model": "26m",
+    "max_size": 16,
+    "seed": 29,
+    "threads": 4,
+    "max_steps": 128,
+    "training_sizes": [
+      8,
+      16
+    ],
+    "wall_fraction": 0.25,
+    "public_maze_fraction": 0.5,
+    "shaping_coef": 0.2,
+    "sft_steps": 200,
+    "sft_batch_size": 64,
+    "sft_lr": 0.0003,
+    "sft_eval_every": 50,
+    "num_envs": 8,
+    "rollout_steps": 16,
+    "ppo_updates": 24,
+    "ppo_epochs": 2,
+    "ppo_batch_size": 64,
+    "ppo_lr": 5e-06,
+    "gamma": 0.995,
+    "gae_lambda": 0.95,
+    "clip_epsilon": 0.2,
+    "value_clip": 0.2,
+    "vf_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.03,
+    "calibration_coef": 0.2,
+    "risk_coef": 0.25,
+    "risk_threshold": 0.9,
+    "ppo_log_every": 10,
+    "eval_seed": 261211,
+    "eval_episodes": 192,
+    "eval_batch_size": 32,
+    "experiment_seeds": [
+      17,
+      29,
+      43
+    ],
+    "encoding": "local",
+    "attention_style": "minimind2",
+    "backbone_weights": "data/pretrained/minimind2-small.safetensors",
+    "planner_iterations": 128,
+    "maze_topology": "mixed",
+    "balanced_cohorts": true,
+    "augment_positions": 96,
+    "balance_sft_sizes": true,
+    "balance_training_sizes": true,
+    "memory_coef": 0.0,
+    "use_memory_observations": false,
+    "bootstrap_time_limits": false,
+    "eval_splits": [
+      "test",
+      "ood"
+    ]
+  },
+  "python": "3.11.10 | packaged by conda-forge | (main, Oct 16 2024, 01:27:36) [GCC 13.3.0]",
+  "torch": "2.1.2+cu121",
+  "numpy": "1.26.4",
+  "cuda": "12.1",
+  "cuda_visible_devices": "7",
+  "git_revision": "82eeab3b9768c1d8494968af7dcd8a4c7d6e9619",
+  "stage": "sft",
+  "parameters": 26621957,
+  "initialization": {
+    "repository": "jingyaogong/MiniMind2-Small",
+    "revision": "8c0c0de640cd532fee03d329b95a58c56591b5bc",
+    "sha256": "83bfe6f127c98120a3410aab65eee3b66b8301ac352c20b7efd5e2eb688f6d85",
+    "bytes": 51667832,
+    "file": "model.safetensors",
+    "strict_backbone_import": true,
+    "attention_style": "minimind2",
+    "structured_embedding_rows_reinitialized": 234,
+    "loaded_backbone_parameters": 25829888,
+    "preserved_pretrained_parameters": 25710080
+  },
+  "train_rows": 6225,
+  "data_provenance": {
+    "dataset": "C-Tianyu/NanoJev-Data",
+    "revision": "7afc5257c0f3ff0ba08512729888a51d94b40e7e",
+    "max_size": 16,
+    "files_sha256": {
+      "stage2/train.jsonl": "3586b2c544e04ac4f45d3aef25be1d663d872b3b636bf91e70e20f40fac4a5d2",
+      "games_v4/data/scaled_games_v4b/policy/train.jsonl": "af6065315d383bce2f137b3095cc9912aafe1edf0a3ee7c119c9b7af4a0ac399",
+      "stage2/dev.jsonl": "e7fb075f4d5a27f2c7675dabd6404c1b0faff4d8615a18b5ac1f3a74ca1ff760",
+      "games_v4/data/scaled_games_v4b/policy/dev.jsonl": "5e34f86e60dffce37d9454c4ffb978c987ba8467de35c5f79dab99bdb24f3d6b",
+      "stage2/calibration.jsonl": "def5c0f9b58d18b47db20d119f9a7f963706449cbc44caf286c90e7e1ce00353",
+      "games_v4/data/scaled_games_v4b/policy/calibration.jsonl": "c2b279ecd835068c20bc328c34bca970feee1e8afab67b1f7dea0c201f0d824f",
+      "stage2/test.jsonl": "f6f2746790706b4fa8d976dd9d9d2d87c56918f18d199f14b38970ec92c899b3",
+      "games_v4/data/scaled_games_v4b/policy/test.jsonl": "54e573515e5d1e2c55308763a857d9bb46f2c02b2cbd23e50a4544587a69501c",
+      "stage2/ood.jsonl": "1f92bdc8f6aed81dde79cf4a4ab1baeda0977c136035f57c51a0650d600900ea",
+      "games_v4/data/scaled_games_v4b/policy/ood.jsonl": "ac4ea92590a95f40cd2134ad64f450c369601745b36d91ebf5692d9f39ea3135"
+    },
+    "statistics": {
+      "test": {
+        "input_rows": 331,
+        "non_maze_or_oversize": 63,
+        "cross_split_map_removed": 0,
+        "duplicate_state_removed": 0,
+        "rows": 268,
+        "maps": 87,
+        "solvable": 208.0
+      },
+      "ood": {
+        "input_rows": 152,
+        "non_maze_or_oversize": 32,
+        "cross_split_map_removed": 0,
+        "duplicate_state_removed": 0,
+        "rows": 120,
+        "maps": 40,
+        "solvable": 90.0
+      },
+      "calibration": {
+        "input_rows": 212,
+        "non_maze_or_oversize": 60,
+        "cross_split_map_removed": 0,
+        "duplicate_state_removed": 0,
+        "rows": 152,
+        "maps": 48,
+        "solvable": 122.0
+      },
+      "dev": {
+        "input_rows": 213,
+        "non_maze_or_oversize": 61,
+        "cross_split_map_removed": 0,
+        "duplicate_state_removed": 0,
+        "rows": 152,
+        "maps": 47,
+        "solvable": 122.0
+      },
+      "train": {
+        "input_rows": 3665,
+        "non_maze_or_oversize": 1169,
+        "cross_split_map_removed": 0,
+        "duplicate_state_removed": 0,
+        "rows": 2496,
+        "maps": 324,
+        "solvable": 1896.0
+      }
+    },
+    "choice_source": "public gold_probs.action / optimal_actions.action",
+    "noul_sft_target": "public gold.solvable (reachability, not empirical policy success)",
+    "risk_target": "independently computed: 0 progress, 1 legal nonprogress, 2 collision",
+    "split_protocol": "official splits; D4 map+goal disjoint, holdout priority"
+  }
+}

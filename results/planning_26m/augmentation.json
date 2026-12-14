@@ -1,0 +1,13 @@
+{
+  "original_public_expert_rows": 2496,
+  "derived_rows": 3729,
+  "total_rows": 6225,
+  "maps": 324,
+  "max_positions_per_map": 96,
+  "holdout_overlap": 0,
+  "sizes": {
+    "4": 4709,
+    "8": 316,
+    "16": 1200
+  }
+}

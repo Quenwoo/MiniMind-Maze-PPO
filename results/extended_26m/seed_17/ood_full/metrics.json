@@ -1,0 +1,159 @@
+{
+  "checkpoint": "runs/extended_26m/seed_17/full/last.pt",
+  "variant": "full",
+  "split": "ood",
+  "eval_seed": 91281,
+  "config": {
+    "model": "26m",
+    "max_size": 16,
+    "seed": 17,
+    "threads": 4,
+    "max_steps": 128,
+    "training_sizes": [
+      4,
+      8,
+      16
+    ],
+    "wall_fraction": 0.25,
+    "public_maze_fraction": 0.5,
+    "shaping_coef": 0.2,
+    "sft_steps": 800,
+    "sft_batch_size": 128,
+    "sft_lr": 0.0001,
+    "sft_eval_every": 100,
+    "num_envs": 16,
+    "rollout_steps": 32,
+    "ppo_updates": 60,
+    "ppo_epochs": 4,
+    "ppo_batch_size": 128,
+    "ppo_lr": 1e-05,
+    "gamma": 0.995,
+    "gae_lambda": 0.95,
+    "clip_epsilon": 0.2,
+    "value_clip": 0.2,
+    "vf_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.03,
+    "calibration_coef": 0.2,
+    "risk_coef": 0.5,
+    "risk_threshold": 0.5,
+    "ppo_log_every": 10,
+    "eval_seed": 91281,
+    "eval_episodes": 192,
+    "eval_batch_size": 32,
+    "experiment_seeds": [
+      17,
+      29,
+      43
+    ],
+    "encoding": "local",
+    "attention_style": "minimind2",
+    "backbone_weights": "data/pretrained/minimind2-small.safetensors",
+    "balanced_cohorts": true,
+    "augment_positions": 64,
+    "balance_sft_sizes": true,
+    "balance_training_sizes": true,
+    "memory_coef": 1.5,
+    "bootstrap_time_limits": false,
+    "eval_splits": [
+      "test",
+      "ood"
+    ]
+  },
+  "generated_episodes": {
+    "episodes": 192,
+    "success_rate": 0.9322916666666666,
+    "success_rate_wilson95": [
+      0.8876160972270705,
+      0.9600076966961816
+    ],
+    "mean_return": 0.7146917317708333,
+    "mean_steps": 20.130208333333332,
+    "collision_rate": 0.0,
+    "spl": 0.776499900773986,
+    "noul_brier": 0.06800975214330775,
+    "noul_ece": 0.04785328886161251
+  },
+  "generated_episodes_by_size": {
+    "4": {
+      "episodes": 64,
+      "success_rate": 1.0,
+      "success_rate_wilson95": [
+        0.9433739770288436,
+        1.0
+      ],
+      "mean_return": 1.10705078125,
+      "mean_steps": 2.921875,
+      "collision_rate": 0.0,
+      "spl": 0.9955357142857143,
+      "noul_brier": 0.009270832710607468,
+      "noul_ece": 0.06511223316192624
+    },
+    "8": {
+      "episodes": 64,
+      "success_rate": 0.96875,
+      "success_rate_wilson95": [
+        0.8930250611770575,
+        0.9913880422874833
+      ],
+      "mean_return": 0.828869140625,
+      "mean_steps": 15.75,
+      "collision_rate": 0.0,
+      "spl": 0.7631916680902888,
+      "noul_brier": 0.03098015141847099,
+      "noul_ece": 0.020095307379961014
+    },
+    "16": {
+      "episodes": 64,
+      "success_rate": 0.828125,
+      "success_rate_wilson95": [
+        0.7178655850983409,
+        0.9012235873268377
+      ],
+      "mean_return": 0.20815527343750007,
+      "mean_steps": 41.71875,
+      "collision_rate": 0.0,
+      "spl": 0.5707723199459553,
+      "noul_brier": 0.1637782723008448,
+      "noul_ece": 0.15678276959806678
+    }
+  },
+  "public_expert_states": {
+    "states": 120,
+    "choice_accuracy": 0.9,
+    "risk_accuracy": 0.80625,
+    "reachability_brier": 0.22899429307045974,
+    "reachability_ece": 0.21046011696259181
+  },
+  "public_episodes": {
+    "episodes": 90,
+    "success_rate": 1.0,
+    "success_rate_wilson95": [
+      0.9590629315783191,
+      0.9999999999999999
+    ],
+    "mean_return": 1.0056851851851851,
+    "mean_steps": 7.866666666666666,
+    "collision_rate": 0.0,
+    "spl": 0.8996214976649759,
+    "noul_brier": 0.004157657578512068,
+    "noul_ece": 0.035568028688430765
+  },
+  "public_episodes_by_size": {
+    "6": {
+      "episodes": 90,
+      "success_rate": 1.0,
+      "success_rate_wilson95": [
+        0.9590629315783191,
+        0.9999999999999999
+      ],
+      "mean_return": 1.0056851851851851,
+      "mean_steps": 7.866666666666666,
+      "collision_rate": 0.0,
+      "spl": 0.8996214976649759,
+      "noul_brier": 0.004157657578512068,
+      "noul_ece": 0.035568028688430765
+    }
+  }
+}

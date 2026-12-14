@@ -1,0 +1,144 @@
+{
+  "unit_tests": {
+    "passed": 37,
+    "failed": 0,
+    "command": ".venv/bin/python -m pytest -q"
+  },
+  "registered_core_sources_unchanged": true,
+  "source_sha256": {
+    "maze_rl/__init__.py": "8410782fff9b66c5a90b906039d19daf362631a2a6442ce3708fdac3d1de7470",
+    "maze_rl/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "maze_rl/cli.py": "5b8c9bcdba437c426ca3b0c899f30a808f4763104852f51629e700465d447f46",
+    "maze_rl/data.py": "6504c561a1042dd7e0bf6bce37b3117e5876d8917d9eb8fa07a876b927487261",
+    "maze_rl/env.py": "8d873dc420eead2a83cc43e5dfd34db121d45df35750e3d54614303874481b58",
+    "maze_rl/evaluate.py": "42f1423b59480ad10c48058fc42808c29a316b6e6562789f6fa76d5210b6d192",
+    "maze_rl/experiments.py": "8df356bd44efdf2ae3c077a8286f71203921c5dce2a77532cca86ae99f8c11dd",
+    "maze_rl/model.py": "fb2ae9267ea8bb319b3447f612988cee991a92b682a4e5a7712d9f2fd2007519",
+    "maze_rl/ppo.py": "d7c2d8918defbc51109efb089bea1d0d32b127271c8b87a3a8e6e5f33e12eb21",
+    "maze_rl/pretrained.py": "da3ff69ae0e3bb3d96a4d07cded79942473e5490e1826dbfdff7ab660c3b2eca",
+    "maze_rl/sft.py": "81fa4953912f33e2fe7613bc621223703fbc313eadddcb04ba70e59bc8275c20",
+    "maze_rl/utils.py": "007041f0ae198a5507d8cdd032a8136589a89542d65c2ff84e0ff9efae3e7e4a"
+  },
+  "map_audits": [
+    {
+      "seed": 17,
+      "method": "ppo",
+      "training_maps": 709,
+      "overlap": 0
+    },
+    {
+      "seed": 17,
+      "method": "calibration",
+      "training_maps": 760,
+      "overlap": 0
+    },
+    {
+      "seed": 17,
+      "method": "risk",
+      "training_maps": 760,
+      "overlap": 0
+    },
+    {
+      "seed": 17,
+      "method": "full",
+      "training_maps": 776,
+      "overlap": 0
+    },
+    {
+      "seed": 29,
+      "method": "ppo",
+      "training_maps": 707,
+      "overlap": 0
+    },
+    {
+      "seed": 29,
+      "method": "calibration",
+      "training_maps": 750,
+      "overlap": 0
+    },
+    {
+      "seed": 29,
+      "method": "risk",
+      "training_maps": 749,
+      "overlap": 0
+    },
+    {
+      "seed": 29,
+      "method": "full",
+      "training_maps": 763,
+      "overlap": 0
+    },
+    {
+      "seed": 43,
+      "method": "ppo",
+      "training_maps": 719,
+      "overlap": 0
+    },
+    {
+      "seed": 43,
+      "method": "calibration",
+      "training_maps": 747,
+      "overlap": 0
+    },
+    {
+      "seed": 43,
+      "method": "risk",
+      "training_maps": 711,
+      "overlap": 0
+    },
+    {
+      "seed": 43,
+      "method": "full",
+      "training_maps": 765,
+      "overlap": 0
+    }
+  ],
+  "report": {
+    "path": "report/main.pdf",
+    "pages": 14,
+    "sha256": "aba1c59515ec3efcd598cf24c41e56f8a658041e372ee6805b9a5fef84511a76",
+    "scope": "original local-observation study and separately registered memory-free planning follow-up",
+    "student_name": "林宏宇",
+    "student_id": "23320093",
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "repository_url_status": "https://github.com/Quenwoo/MiniMind-Maze-PPO",
+    "template": {
+      "source_url": "https://www.overleaf.com/read/jngkwhzxrfkb",
+      "project_id": "61b6ef8b9a80e4339e9d6758",
+      "documentclass": "memoir",
+      "options": [
+        "a4paper",
+        "12pt",
+        "oneside",
+        "article"
+      ],
+      "geometry_matches_original_template": true,
+      "all_pages_have_identity_header_and_current_total_footer": true,
+      "provenance_path": "report/template/PROVENANCE.json",
+      "header": "Student name and ID on one line; course on right; no date"
+    }
+  },
+  "demo_16": {
+    "success": true,
+    "collision": false,
+    "steps": 15,
+    "shortest_path": 15
+  },
+  "packages": {
+    "torch": "2.1.2",
+    "numpy": "1.26.4",
+    "transformers": "4.49.0",
+    "safetensors": "0.8.0",
+    "matplotlib": "3.10.8",
+    "pytest": "9.1.1"
+  },
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "ppo_training_runs": 12,
+  "generated_test_cases_per_split": 192,
+  "source_weights": "official MiniMind2-Small, strict parameter load; embedding and RMSNorm adaptations documented"
+}

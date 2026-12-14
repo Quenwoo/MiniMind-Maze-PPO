@@ -1,0 +1,2374 @@
+{
+  "local_observations_identical": true,
+  "interpretation": "Separate diagnostic cases, not part of registered main test success. Only distant gap geometry changes. No teacher output enters prediction.",
+  "planner": {
+    "first_choice": [
+      "south",
+      "north"
+    ],
+    "predictions": [
+      {
+        "Choice": {
+          "north": 0.015011554583907127,
+          "east": 7.0097414336814726e-15,
+          "south": 0.9118702411651611,
+          "west": 0.07311829179525375
+        },
+        "Noul": 0.9998117089271545,
+        "Score": {
+          "north": {
+            "probabilities": [
+              0.5173266530036926,
+              0.48252958059310913,
+              0.00014383194502443075
+            ],
+            "expected_level": 0.48281723260879517
+          },
+          "east": {
+            "probabilities": [
+              1.0304820534656756e-05,
+              1.4639217624790035e-05,
+              0.9999750852584839
+            ],
+            "expected_level": 1.9999648332595825
+          },
+          "south": {
+            "probabilities": [
+              0.4039987027645111,
+              0.595841646194458,
+              0.00015966578212101012
+            ],
+            "expected_level": 0.5961609482765198
+          },
+          "west": {
+            "probabilities": [
+              0.42136916518211365,
+              0.5784617066383362,
+              0.00016915214655455202
+            ],
+            "expected_level": 0.5788000226020813
+          }
+        }
+      },
+      {
+        "Choice": {
+          "north": 0.9118618369102478,
+          "east": 7.0102924286136615e-15,
+          "south": 0.015014099888503551,
+          "west": 0.07312415540218353
+        },
+        "Noul": 0.9998117089271545,
+        "Score": {
+          "north": {
+            "probabilities": [
+              0.5563032627105713,
+              0.4435553550720215,
+              0.0001413762365700677
+            ],
+            "expected_level": 0.44383811950683594
+          },
+          "east": {
+            "probabilities": [
+              1.0304820534656756e-05,
+              1.4639217624790035e-05,
+              0.9999750852584839
+            ],
+            "expected_level": 1.9999648332595825
+          },
+          "south": {
+            "probabilities": [
+              0.3686061501502991,
+              0.6312351226806641,
+              0.00015868507034610957
+            ],
+            "expected_level": 0.631552517414093
+          },
+          "west": {
+            "probabilities": [
+              0.42227986454963684,
+              0.577551007270813,
+              0.00016915066225919873
+            ],
+            "expected_level": 0.5778893232345581
+          }
+        }
+      }
+    ],
+    "metrics": {
+      "episodes": 2,
+      "success_rate": 1.0,
+      "success_rate_wilson95": [
+        0.34237195288961925,
+        1.0
+      ],
+      "mean_return": 1.0756875,
+      "mean_steps": 10.0,
+      "collision_rate": 0.0,
+      "spl": 1.0,
+      "noul_brier": 3.545352811329394e-08,
+      "noul_ece": 0.00018829107284545898
+    },
+    "episodes": [
+      {
+        "spec": {
+          "size": 8,
+          "walls": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "start": [
+            3,
+            2
+          ],
+          "goal": [
+            3,
+            5
+          ],
+          "source": "counterfactual-lower-gap"
+        },
+        "group": "077e08278fc6d4f068fa174615d099d50dab783eef9599bf5e3c85417c09f83f",
+        "success": true,
+        "steps": 11,
+        "return": 1.081875,
+        "collisions": 0,
+        "initial_noul": 0.9998117089271545,
+        "trajectory": [
+          {
+            "position": [
+              3,
+              2
+            ],
+            "action": "south"
+          },
+          {
+            "position": [
+              4,
+              2
+            ],
+            "action": "south"
+          },
+          {
+            "position": [
+              5,
+              2
+            ],
+            "action": "south"
+          },
+          {
+            "position": [
+              6,
+              2
+            ],
+            "action": "south"
+          },
+          {
+            "position": [
+              7,
+              2
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              7,
+              3
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              7,
+              4
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              6,
+              4
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              5,
+              4
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              4,
+              4
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              3,
+              4
+            ],
+            "action": "east"
+          }
+        ],
+        "shortest_path": 11,
+        "spl": 1.0
+      },
+      {
+        "spec": {
+          "size": 8,
+          "walls": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "start": [
+            3,
+            2
+          ],
+          "goal": [
+            3,
+            5
+          ],
+          "source": "counterfactual-upper-gap"
+        },
+        "group": "cb39cab3968159148ca2f268471521986043d1ea0d43ec725af9515366813081",
+        "success": true,
+        "steps": 9,
+        "return": 1.0695,
+        "collisions": 0,
+        "initial_noul": 0.9998117089271545,
+        "trajectory": [
+          {
+            "position": [
+              3,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              2,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              1,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              3
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              4
+            ],
+            "action": "south"
+          },
+          {
+            "position": [
+              1,
+              4
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              1,
+              5
+            ],
+            "action": "south"
+          },
+          {
+            "position": [
+              2,
+              5
+            ],
+            "action": "south"
+          }
+        ],
+        "shortest_path": 9,
+        "spl": 1.0
+      }
+    ],
+    "exact_history_invariance": true
+  },
+  "local": {
+    "first_choice": [
+      "north",
+      "north"
+    ],
+    "predictions": [
+      {
+        "Choice": {
+          "north": 0.5972424149513245,
+          "east": 0.00016218512610066682,
+          "south": 0.15422792732715607,
+          "west": 0.24836744368076324
+        },
+        "Noul": 0.9926046133041382,
+        "Score": {
+          "north": {
+            "probabilities": [
+              0.6631508469581604,
+              0.3367331326007843,
+              0.00011603270831983536
+            ],
+            "expected_level": 0.3369652032852173
+          },
+          "east": {
+            "probabilities": [
+              7.211902266135439e-05,
+              1.6024378055590205e-05,
+              0.999911904335022
+            ],
+            "expected_level": 1.9998397827148438
+          },
+          "south": {
+            "probabilities": [
+              0.2589302361011505,
+              0.7409657835960388,
+              0.00010393881530035287
+            ],
+            "expected_level": 0.7411736845970154
+          },
+          "west": {
+            "probabilities": [
+              0.4136830270290375,
+              0.5862109065055847,
+              0.00010606973228277639
+            ],
+            "expected_level": 0.5864230394363403
+          }
+        }
+      },
+      {
+        "Choice": {
+          "north": 0.5972424149513245,
+          "east": 0.00016218512610066682,
+          "south": 0.15422792732715607,
+          "west": 0.24836744368076324
+        },
+        "Noul": 0.9926046133041382,
+        "Score": {
+          "north": {
+            "probabilities": [
+              0.6631507873535156,
+              0.3367331624031067,
+              0.00011603270104387775
+            ],
+            "expected_level": 0.3369652330875397
+          },
+          "east": {
+            "probabilities": [
+              7.211902266135439e-05,
+              1.6024378055590205e-05,
+              0.999911904335022
+            ],
+            "expected_level": 1.9998397827148438
+          },
+          "south": {
+            "probabilities": [
+              0.2589302361011505,
+              0.7409657835960388,
+              0.00010393881530035287
+            ],
+            "expected_level": 0.7411736845970154
+          },
+          "west": {
+            "probabilities": [
+              0.41368308663368225,
+              0.5862108469009399,
+              0.00010606972500681877
+            ],
+            "expected_level": 0.5864229798316956
+          }
+        }
+      }
+    ],
+    "metrics": {
+      "episodes": 2,
+      "success_rate": 0.0,
+      "success_rate_wilson95": [
+        0.0,
+        0.6576280471103807
+      ],
+      "mean_return": -2.1435000000000026,
+      "mean_steps": 128.0,
+      "collision_rate": 0.0,
+      "spl": 0.0,
+      "noul_brier": 0.9852639183526577,
+      "noul_ece": 0.9926046133041382
+    },
+    "episodes": [
+      {
+        "spec": {
+          "size": 8,
+          "walls": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "start": [
+            3,
+            2
+          ],
+          "goal": [
+            3,
+            5
+          ],
+          "source": "counterfactual-lower-gap"
+        },
+        "group": "077e08278fc6d4f068fa174615d099d50dab783eef9599bf5e3c85417c09f83f",
+        "success": false,
+        "steps": 128,
+        "return": -2.0553750000000024,
+        "collisions": 0,
+        "initial_noul": 0.9926046133041382,
+        "trajectory": [
+          {
+            "position": [
+              3,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              2,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              1,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              1,
+              1
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "south"
+          }
+        ],
+        "shortest_path": 11,
+        "spl": 0.0
+      },
+      {
+        "spec": {
+          "size": 8,
+          "walls": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "start": [
+            3,
+            2
+          ],
+          "goal": [
+            3,
+            5
+          ],
+          "source": "counterfactual-upper-gap"
+        },
+        "group": "cb39cab3968159148ca2f268471521986043d1ea0d43ec725af9515366813081",
+        "success": false,
+        "steps": 128,
+        "return": -2.231625000000003,
+        "collisions": 0,
+        "initial_noul": 0.9926046133041382,
+        "trajectory": [
+          {
+            "position": [
+              3,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              2,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              1,
+              2
+            ],
+            "action": "north"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "action": "east"
+          },
+          {
+            "position": [
+              0,
+              2
+            ],
+            "action": "west"
+          }
+        ],
+        "shortest_path": 9,
+        "spl": 0.0
+      }
+    ],
+    "exact_history_invariance": null
+  }
+}

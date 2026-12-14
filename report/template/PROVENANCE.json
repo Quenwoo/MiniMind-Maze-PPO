@@ -1,0 +1,44 @@
+{
+  "source_url": "https://www.overleaf.com/read/jngkwhzxrfkb",
+  "project_id": "61b6ef8b9a80e4339e9d6758",
+  "project_title": "Skabelon til almindelige afleveringer",
+  "retrieved_date": "2026-12-12",
+  "source_files": {
+    "skabelon.tex": "ea6b72e7eb1820e8e48986fad006336c96c0738d4f2eee6550e1736864a13bd5",
+    "skabelon.pdf": "be69c1c9b8814a1783981937587e1e9c6825d4a1a823dc1a83260dfbd7758186",
+    "cirkler.png": "d57123f29f475d8f2429baf671ae21edae3592f569b70c90ee5e70305938940c"
+  },
+  "layout": {
+    "documentclass": "memoir",
+    "options": [
+      "a4paper",
+      "12pt",
+      "oneside",
+      "article"
+    ],
+    "left_margin": "3cm",
+    "upper_margin": "3cm",
+    "headheight": "2cm",
+    "paragraph_indent": "0pt",
+    "font": "Latin Modern",
+    "page_style": "mypagestyle",
+    "footer": "current page of total pages"
+  },
+  "adaptations": [
+    "Danish language and labels translated to English for the required English report.",
+    "Header placeholders replaced with student name and ID on one line, with course on the right; date omitted at the user's request.",
+    "Original report sections mapped to memoir chapter/section levels under its article style.",
+    "Additional packages support Chinese name, code listings and width-constrained result tables; no change to template page geometry."
+  ],
+  "verified_layout": {
+    "Stock height and width": "845.04684pt by 597.50787pt",
+    "Page height and width": "845.04684pt by 597.50787pt",
+    "Text height and width": "679pt by 426pt",
+    "Spine and edge margins": "85.35826pt and 85.35826pt",
+    "Upper and lower margins": "85.35826pt and 80.68858pt",
+    "Headheight and headsep": "56.9055pt and 19.8738pt",
+    "Footskip": "30pt"
+  },
+  "reference_compilation": "Original source compiled in temporary storage with English babel in place of unavailable Danish module; layout commands unchanged.",
+  "report_pages": 14
+}

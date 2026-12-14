@@ -1,0 +1,1275 @@
+{
+  "config": {
+    "model": "26m",
+    "max_size": 16,
+    "seed": 17,
+    "threads": 4,
+    "max_steps": 128,
+    "training_sizes": [
+      8,
+      16
+    ],
+    "wall_fraction": 0.25,
+    "public_maze_fraction": 0.5,
+    "shaping_coef": 0.2,
+    "sft_steps": 200,
+    "sft_batch_size": 64,
+    "sft_lr": 0.0003,
+    "sft_eval_every": 50,
+    "num_envs": 8,
+    "rollout_steps": 16,
+    "ppo_updates": 24,
+    "ppo_epochs": 2,
+    "ppo_batch_size": 64,
+    "ppo_lr": 5e-06,
+    "gamma": 0.995,
+    "gae_lambda": 0.95,
+    "clip_epsilon": 0.2,
+    "value_clip": 0.2,
+    "vf_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.03,
+    "calibration_coef": 0.2,
+    "risk_coef": 0.25,
+    "risk_threshold": 0.9,
+    "ppo_log_every": 10,
+    "eval_seed": 261211,
+    "eval_episodes": 192,
+    "eval_batch_size": 32,
+    "experiment_seeds": [
+      17,
+      29,
+      43
+    ],
+    "encoding": "planner",
+    "attention_style": "minimind2",
+    "backbone_weights": "data/pretrained/minimind2-small.safetensors",
+    "planner_iterations": 128,
+    "maze_topology": "mixed",
+    "balanced_cohorts": true,
+    "augment_positions": 96,
+    "balance_sft_sizes": true,
+    "balance_training_sizes": true,
+    "memory_coef": 0.0,
+    "use_memory_observations": false,
+    "bootstrap_time_limits": false,
+    "eval_splits": [
+      "test",
+      "ood"
+    ]
+  },
+  "rows": [
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "sft",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 7.979765555203114e-06,
+      "noul_brier_std": 1.0390523035328378e-05
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "sft",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 7.428761797457339e-06,
+      "noul_brier_std": 7.620443838734572e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "sft",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 8.497375145812782e-06,
+      "noul_brier_std": 1.3410637437359946e-05
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "ppo",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 7.938550514236593e-07,
+      "noul_brier_std": 1.2492211972005325e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "ppo",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 5.223005729070781e-07,
+      "noul_brier_std": 7.251836264626406e-07
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "ppo",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 1.0489516827574174e-06,
+      "noul_brier_std": 1.7453398546196279e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "calibration",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 9.042059679146655e-07,
+      "noul_brier_std": 1.2066414844567942e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "calibration",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 7.821289882892332e-07,
+      "noul_brier_std": 8.346311762668992e-07
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "calibration",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 1.0188843427143142e-06,
+      "noul_brier_std": 1.5894364775335633e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "risk",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 7.117728282509302e-07,
+      "noul_brier_std": 1.077434221684392e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "risk",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 5.489724501475439e-07,
+      "noul_brier_std": 7.14284399592531e-07
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "risk",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 8.647065167722932e-07,
+      "noul_brier_std": 1.4255130139111868e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "full",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 9.374303955003407e-07,
+      "noul_brier_std": 1.1799162213299672e-06
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "full",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 9.537459513638733e-07,
+      "noul_brier_std": 9.86395447314733e-07
+    },
+    {
+      "split": "test",
+      "architecture": "planner",
+      "method": "full",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 9.221036612042951e-07,
+      "noul_brier_std": 1.4031814637580523e-06
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "sft",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 0.13368055555555555,
+      "success_rate_std": 0.023485675795952572,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.1274398344772564,
+      "spl_std": 0.020923607097463326,
+      "noul_brier_mean": 0.860427328644783,
+      "noul_brier_std": 0.022844890200390457
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "sft",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 0.23297491039426524,
+      "success_rate_std": 0.07628600951180202,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.22219921130113743,
+      "spl_std": 0.06741415390546508,
+      "noul_brier_mean": 0.7611660595482338,
+      "noul_brier_std": 0.07479139155314521
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "sft",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 0.04040404040404041,
+      "success_rate_std": 0.026724760717824144,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.03842345018815607,
+      "spl_std": 0.023365089176916102,
+      "noul_brier_mean": 0.953672763250632,
+      "noul_brier_std": 0.028187676870914894
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "ppo",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 0.1232638888888889,
+      "success_rate_std": 0.0369510358572791,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.11748092166200336,
+      "spl_std": 0.03128036617704488,
+      "noul_brier_mean": 0.8712043154419558,
+      "noul_brier_std": 0.03547959328321093
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "ppo",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 0.2186379928315412,
+      "success_rate_std": 0.07159492600515475,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.2132697287620887,
+      "spl_std": 0.06856793588604837,
+      "noul_brier_mean": 0.7756907273650939,
+      "noul_brier_std": 0.06971812591197565
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "ppo",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 0.033670033670033676,
+      "success_rate_std": 0.005831820900905312,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.02749749681040804,
+      "spl_std": 0.004859326551557927,
+      "noul_brier_mean": 0.9609292012111288,
+      "noul_brier_std": 0.007382812447774008
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "full",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 0.13020833333333334,
+      "success_rate_std": 0.010416666666666664,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.11969629051676445,
+      "spl_std": 0.016436578696738723,
+      "noul_brier_mean": 0.8618243544506425,
+      "noul_brier_std": 0.014736040676978049
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "full",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 93,
+      "success_rate_mean": 0.22222222222222224,
+      "success_rate_std": 0.022383505370603574,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.2063935661020204,
+      "spl_std": 0.03292887939552005,
+      "noul_brier_mean": 0.7700127370726592,
+      "noul_brier_std": 0.023956581009966747
+    },
+    {
+      "split": "test",
+      "architecture": "local",
+      "method": "full",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 99,
+      "success_rate_mean": 0.04377104377104377,
+      "success_rate_std": 0.015429547794464107,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.03825339527000892,
+      "spl_std": 0.007122862056132153,
+      "noul_brier_mean": 0.9480716313814753,
+      "noul_brier_std": 0.019164286933472142
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "sft",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 6.755031494270419e-06,
+      "noul_brier_std": 1.0463662776008762e-05
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "sft",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 6.331349217875551e-06,
+      "noul_brier_std": 9.495988048269515e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "sft",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 7.1448191885536965e-06,
+      "noul_brier_std": 1.1357756988835295e-05
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "ppo",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 6.129197023252431e-07,
+      "noul_brier_std": 9.862281139190983e-07
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "ppo",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 5.265037967731082e-07,
+      "noul_brier_std": 8.233634826025873e-07
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "ppo",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 6.924223354332071e-07,
+      "noul_brier_std": 1.136276176726525e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "calibration",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 8.015678433103011e-07,
+      "noul_brier_std": 1.164096094767876e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "calibration",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 7.312101374889218e-07,
+      "noul_brier_std": 9.743773126026476e-07
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "calibration",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 8.662969326659702e-07,
+      "noul_brier_std": 1.3421143110909378e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "risk",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 6.130553473759902e-07,
+      "noul_brier_std": 9.773176391741837e-07
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "risk",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 5.401084383860494e-07,
+      "noul_brier_std": 8.272681595815777e-07
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "risk",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 6.801665036467359e-07,
+      "noul_brier_std": 1.1158109903873086e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "full",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 9.187850003835842e-07,
+      "noul_brier_std": 1.3330941797581647e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "full",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 8.6141725694573e-07,
+      "noul_brier_std": 1.147183473067952e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "planner",
+      "method": "full",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 1.0,
+      "success_rate_std": 0.0,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 1.0,
+      "spl_std": 0.0,
+      "noul_brier_mean": 9.715633243464103e-07,
+      "noul_brier_std": 1.508296879714487e-06
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "sft",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 0.140625,
+      "success_rate_std": 0.028998772723073035,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.1303436490479226,
+      "spl_std": 0.019149097495060555,
+      "noul_brier_mean": 0.8535473997760824,
+      "noul_brier_std": 0.031872901423021426
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "sft",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 0.2536231884057971,
+      "success_rate_std": 0.03320707025330318,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.2441744469221239,
+      "spl_std": 0.02400616984381017,
+      "noul_brier_mean": 0.741881734709287,
+      "noul_brier_std": 0.035923485490623124
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "sft",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 0.036666666666666674,
+      "success_rate_std": 0.028867513459481294,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.02561931500365733,
+      "spl_std": 0.01617824831085829,
+      "noul_brier_mean": 0.9562798116375343,
+      "noul_brier_std": 0.030471674480456495
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "ppo",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 0.13541666666666666,
+      "success_rate_std": 0.022702598664274345,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.13065256510177883,
+      "spl_std": 0.019428824824630687,
+      "noul_brier_mean": 0.8593283534889777,
+      "noul_brier_std": 0.02519630730265813
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "ppo",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 0.23913043478260868,
+      "success_rate_std": 0.018826639212705193,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.2332878856738878,
+      "spl_std": 0.008707047310684338,
+      "noul_brier_mean": 0.7560410536506185,
+      "noul_brier_std": 0.021265093639301784
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "ppo",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 0.04,
+      "success_rate_std": 0.02645751311064591,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.0362280701754386,
+      "spl_std": 0.02930530301595394,
+      "noul_brier_mean": 0.9543526693402681,
+      "noul_brier_std": 0.029017530942831077
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "full",
+      "topology": "all",
+      "seeds": 3,
+      "maps": 192,
+      "success_rate_mean": 0.1371527777777778,
+      "success_rate_std": 0.021049228564205113,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.13277614164735377,
+      "spl_std": 0.015442149319205489,
+      "noul_brier_mean": 0.8545390786469428,
+      "noul_brier_std": 0.023642860180871698
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "full",
+      "topology": "random",
+      "seeds": 3,
+      "maps": 92,
+      "success_rate_mean": 0.25,
+      "success_rate_std": 0.018826639212705176,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.2416713036633985,
+      "spl_std": 0.008750864690888583,
+      "noul_brier_mean": 0.7428437171123222,
+      "noul_brier_std": 0.02143890845214896
+    },
+    {
+      "split": "ood",
+      "architecture": "local",
+      "method": "full",
+      "topology": "corridor",
+      "seeds": 3,
+      "maps": 100,
+      "success_rate_mean": 0.03333333333333333,
+      "success_rate_std": 0.02309401076758503,
+      "collision_rate_mean": 0.0,
+      "collision_rate_std": 0.0,
+      "spl_mean": 0.0325925925925926,
+      "spl_std": 0.021811010169385858,
+      "noul_brier_mean": 0.9572988112587936,
+      "noul_brier_std": 0.02568268850606988
+    }
+  ],
+  "paired_effects": {
+    "test": {
+      "architecture_and_information": {
+        "success_rate": {
+          "difference": 0.8767361111111112,
+          "ci95": [
+            0.8229166666666666,
+            0.9270833333333334
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.8825190783379967,
+          "ci95": [
+            0.8314441623343762,
+            0.9294507575757576
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": -0.8712033780115601,
+          "ci95": [
+            -0.9204282793245268,
+            -0.8172067472001515
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      },
+      "planning_vs_local_combined": {
+        "success_rate": {
+          "difference": 0.8697916666666666,
+          "ci95": [
+            0.8246527777777778,
+            0.9131944444444444
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.8803037094832357,
+          "ci95": [
+            0.8355379279361599,
+            0.9223710830206074
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": -0.861823417020247,
+          "ci95": [
+            -0.9052773001122715,
+            -0.8166493618831091
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      },
+      "within_planner_combination": {
+        "success_rate": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": 1.4357534407668146e-07,
+          "ci95": [
+            -5.472926651881962e-07,
+            6.48501179064768e-07
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      },
+      "within_planner_ppo": {
+        "success_rate": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": -7.1859105037794556e-06,
+          "ci95": [
+            -1.7761375208337173e-05,
+            2.773298738804423e-10
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      }
+    },
+    "ood": {
+      "architecture_and_information": {
+        "success_rate": {
+          "difference": 0.8645833333333334,
+          "ci95": [
+            0.8142361111111112,
+            0.9097222222222222
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.8693474348982212,
+          "ci95": [
+            0.821507033112507,
+            0.9122019121418893
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": -0.8593274347039773,
+          "ci95": [
+            -0.905173216692791,
+            -0.8083139934740329
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      },
+      "planning_vs_local_combined": {
+        "success_rate": {
+          "difference": 0.8628472222222222,
+          "ci95": [
+            0.8107638888888888,
+            0.9079861111111112
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.8672238583526463,
+          "ci95": [
+            0.8185625899142945,
+            0.9104662698412699
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": -0.8545381598619426,
+          "ci95": [
+            -0.9006875123079549,
+            -0.802073439825109
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      },
+      "within_planner_combination": {
+        "success_rate": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": 3.058652980583412e-07,
+          "ci95": [
+            1.7835711611328503e-10,
+            7.517462717480167e-07
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      },
+      "within_planner_ppo": {
+        "success_rate": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "spl": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        },
+        "noul_brier": {
+          "difference": -6.142111791945175e-06,
+          "ci95": [
+            -1.6600338210798977e-05,
+            2.75142834442003e-10
+          ],
+          "training_seeds": 3,
+          "maze_cases": 192,
+          "bootstrap_repetitions": 10000,
+          "bootstrap_seed": 67091
+        }
+      }
+    }
+  },
+  "iteration_ablations": {
+    "one_iteration": {
+      "success_rate_mean": 0.12847222222222224,
+      "success_rate_std": 0.00795586058152055,
+      "collision_rate_mean": 0.0
+    },
+    "eight_iterations": {
+      "success_rate_mean": 0.4982638888888889,
+      "success_rate_std": 0.00300703265202929,
+      "collision_rate_mean": 0.0
+    }
+  },
+  "topology": {
+    "test": {
+      "maps": 192,
+      "max_shortest_path": 76,
+      "max_detour_ratio": 21.0,
+      "median_detour_ratio": 1.2857142857142858,
+      "infeasible_task_horizons": 0
+    },
+    "ood": {
+      "maps": 192,
+      "max_shortest_path": 82,
+      "max_detour_ratio": 13.666666666666666,
+      "median_detour_ratio": 1.4444444444444444,
+      "infeasible_task_horizons": 0
+    }
+  },
+  "map_audits": [
+    {
+      "architecture": "planner",
+      "method": "ppo",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "ppo",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "ppo",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "calibration",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "calibration",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "calibration",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "risk",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "risk",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "risk",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "full",
+      "seed": 17,
+      "training_maps": 106,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "full",
+      "seed": 29,
+      "training_maps": 109,
+      "overlap": 0
+    },
+    {
+      "architecture": "planner",
+      "method": "full",
+      "seed": 43,
+      "training_maps": 94,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "ppo",
+      "seed": 17,
+      "training_maps": 38,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "ppo",
+      "seed": 29,
+      "training_maps": 35,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "ppo",
+      "seed": 43,
+      "training_maps": 37,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "full",
+      "seed": 17,
+      "training_maps": 37,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "full",
+      "seed": 29,
+      "training_maps": 36,
+      "overlap": 0
+    },
+    {
+      "architecture": "local",
+      "method": "full",
+      "seed": 43,
+      "training_maps": 34,
+      "overlap": 0
+    }
+  ],
+  "interpretation": "Planner/local changes full-map access and architecture together; within-planner contrast isolates calibration+risk. Both use zero external memory."
+}

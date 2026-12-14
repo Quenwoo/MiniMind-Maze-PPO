@@ -1,0 +1,6 @@
+{
+  "seed": 17,
+  "scope": "single-seed SFT initialization diagnostic, not a three-seed PPO effect",
+  "matching": "same architecture, task data, size sampler, SFT update budget and held-out cohorts",
+  "difference": "random initialization instead of official pretrained transfer; newly initialized structured embedding draws also differ between these initialization protocols"
+}

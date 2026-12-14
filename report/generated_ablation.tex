@@ -1,0 +1,17 @@
+\begin{table}[htbp]\centering\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrr}
+\toprule
+Inference mode & Success (\%) & Collision (\%) \\
+\midrule
+default & $94.97 \pm 1.08$ & $0.00 \pm 0.00$ \\
+no memory & $63.37 \pm 2.87$ & $0.00 \pm 0.00$ \\
+no risk & $93.92 \pm 0.60$ & $14.14 \pm 3.17$ \\
+no memory no risk & $62.50 \pm 3.65$ & $0.00 \pm 0.00$ \\
+\bottomrule\end{tabular}\end{adjustbox}
+\caption{Mechanism removal at inference with fixed full-policy checkpoints.}
+\label{tab:memory}
+\end{table}
+Removing memory zeros both visit/attempt input tokens and the visit logit penalty. Removing risk disables the predicted-risk logit adjustment and mask. The resulting scores measure how the trained policy responds to removing each component.
+
+A separate seed-17 initialization control gives 86.98\% SFT success from random initialization versus 89.06\% with official transfer under the same architecture, dataset, balanced sampler and SFT budget. The protocols use different random draws for the structured embeddings, so this one-seed comparison measures the initialization procedures as a whole.

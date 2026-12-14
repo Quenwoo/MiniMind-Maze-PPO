@@ -1,0 +1,20 @@
+\begin{table}[htbp]\centering\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrr}
+\toprule
+Split & Method & Success (\%) & Collision (\%) & SPL & Noul Brier \\
+\midrule
+TEST & SFT & $83.85 \pm 4.63$ & $9.89 \pm 2.98$ & $0.6220 \pm 0.0566$ & $0.1834 \pm 0.0433$ \\
+TEST & PPO & $94.79 \pm 0.90$ & $2.15 \pm 1.92$ & $0.7672 \pm 0.0157$ & $0.0702 \pm 0.0122$ \\
+TEST & PPO + Brier & $95.83 \pm 1.04$ & $1.75 \pm 1.72$ & $0.8033 \pm 0.0083$ & $0.0423 \pm 0.0104$ \\
+TEST & PPO + risk & $93.58 \pm 2.10$ & $0.00 \pm 0.00$ & $0.7747 \pm 0.0103$ & $0.0839 \pm 0.0191$ \\
+TEST & PPO + both & $94.97 \pm 1.08$ & $0.00 \pm 0.00$ & $0.7833 \pm 0.0228$ & $0.0515 \pm 0.0100$ \\
+OOD & SFT & $82.81 \pm 1.88$ & $11.66 \pm 4.03$ & $0.6672 \pm 0.0064$ & $0.2029 \pm 0.0225$ \\
+OOD & PPO & $92.88 \pm 0.30$ & $2.18 \pm 2.15$ & $0.7822 \pm 0.0115$ & $0.0965 \pm 0.0071$ \\
+OOD & PPO + Brier & $94.27 \pm 2.39$ & $4.13 \pm 5.02$ & $0.7979 \pm 0.0051$ & $0.0582 \pm 0.0237$ \\
+OOD & PPO + risk & $92.71 \pm 0.52$ & $0.00 \pm 0.00$ & $0.7899 \pm 0.0063$ & $0.1012 \pm 0.0125$ \\
+OOD & PPO + both & $93.23 \pm 0.52$ & $0.00 \pm 0.00$ & $0.8002 \pm 0.0208$ & $0.0692 \pm 0.0037$ \\
+\bottomrule\end{tabular}\end{adjustbox}
+\caption{Main results: mean and sample standard deviation across three training seeds. Percent columns are in percentage units; other metrics are unitless.}
+\label{tab:main}
+\end{table}

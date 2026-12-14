@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "hardware": "CPU",
+  "batch_size": 32,
+  "tokens": 38,
+  "repetitions": 20,
+  "mean_batch_ms": 159.85341221094131,
+  "p50_batch_ms": 157.65872597694397,
+  "p95_batch_ms": 170.7095704972744,
+  "amortized_ms_per_decision": 4.995419131591916,
+  "scope": "resident FP32 model forward and behavior distribution; excludes tokenization/environment"
+}

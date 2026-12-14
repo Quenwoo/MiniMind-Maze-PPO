@@ -1,0 +1,46 @@
+% Adapted from the teacher's Overleaf project; original files and hashes are
+% retained under template/. Page geometry and base typography are unchanged.
+\documentclass[a4paper,12pt,oneside,article]{memoir}
+\setlrmarginsandblock{3cm}{*}{1}
+\setulmarginsandblock{3cm}{*}{1}
+\setheadfoot{2cm}{\footskip}
+\checkandfixthelayout[nearest]
+\setlength{\parindent}{0pt}
+
+% The teacher's template uses Danish; the course requires an English report.
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{icomma}
+\usepackage{amsmath,amssymb,bm,mathtools,mathdots}
+\usepackage[normalem]{ulem}
+\usepackage{array,booktabs,tabularx}
+\usepackage{graphicx,caption,subfig,xcolor}
+\captionsetup{font=small,labelfont=bf}
+\usepackage{enumerate}
+\usepackage[output-decimal-marker={.}]{siunitx}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\dg}{^{\circ}}
+
+% Report content support; these do not override the template's page layout.
+\usepackage{CJKutf8}
+\usepackage{float,listings,url,adjustbox,microtype}
+\usepackage[hidelinks]{hyperref}
+\input{student}
+
+% Original template page-style structure, with the placeholders filled in.
+\makepagestyle{mypagestyle}
+\copypagestyle{mypagestyle}{empty}
+\makeoddhead{mypagestyle}
+  {\begin{CJK*}{UTF8}{gbsn}\StudentName\end{CJK*}\quad\StudentID}
+  {\quad}
+  {Reinforcement Learning and Game Theory}
+\makeheadrule{mypagestyle}{\textwidth}{\normalrulethickness}
+\makeoddfoot{mypagestyle}{}{\thepage~of~\thelastpage}{}
+\pagestyle{mypagestyle}
