@@ -96,7 +96,7 @@
   "report": {
     "path": "report/main.pdf",
     "pages": 15,
-    "sha256": "f27fe4dd6d5b8c82953fff0d809bd32637c3876418c8a0ecd5c70146ace2685e",
+    "sha256": "1377ed956bd3869afea5a304d7f6d37e9b674d9afbeab69adea0a8d6f63f9acb",
     "scope": "local-observation experiments, fixed-policy Noul refit, and memory-free full-map planning",
     "student_name": "林宏宇",
     "student_id": "23320093",

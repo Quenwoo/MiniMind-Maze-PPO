@@ -4,9 +4,9 @@
 \begin{document}
 \chapter*{Risk-Aware Probabilistic Decisions for Maze Navigation with a MiniMind Backbone}
 \begin{abstract}
-We adapt the official 26M MiniMind2-Small backbone to maze navigation. The model reads a fixed
+This study adapts the official 26M MiniMind2-Small backbone to maze navigation. The model reads a fixed
 38-token local observation and predicts candidate action probabilities (Choice), task success
-(Noul), and action risk (Score). We train it on public NanoJev expert data before applying PPO
+(Noul), and action risk (Score). Training uses public NanoJev expert data followed by PPO
 in a custom maze environment. On 192 generated in-distribution (ID) maps spanning 4-by-4, 8-by-8
 and 16-by-16 sizes, PPO raises mean success across three training seeds from 83.85\% to
 94.79\% (+10.94 percentage points, paired 95\% interval [5.90, 16.15]).
@@ -29,8 +29,8 @@ and a reachable goal may still be missed by the policy. These are distinct decis
 problems: the agent must choose among candidate moves, estimate whether it can finish
 within the budget, and assess the risk of each move.
 
-We formulate these quantities as three outputs of a common model: an action distribution
-(Choice), a task-success probability (Noul), and per-action risk (Score). We adapt
+The decision model represents these quantities as three outputs: an action distribution
+(Choice), a task-success probability (Noul), and per-action risk (Score). I adapt
 MiniMind2-Small to this interface, pretrain it on public NanoJev expert demonstrations,
 and evaluate PPO in an independently implemented maze environment. A matched factorial design measures
 the contributions of a Brier auxiliary objective and predicted-risk constraints.
@@ -58,9 +58,9 @@ from environment rewards and episode boundaries.
 \section{Official pretrained initialization}
 The published MiniMind2-Small checkpoint has 512 hidden units, eight layers, eight query heads,
 two key/value heads and a 1408-unit SwiGLU intermediate layer. Its vocabulary table contains
-6400 entries. We initialize the backbone from the official checkpoint with the original
-attention structure, including the absence of Q/K normalization. Across the main
-experiment, we use RMSNorm epsilon $10^{-6}$. The published checkpoint configuration
+6400 entries. I initialize the backbone from the official checkpoint with the original
+attention structure, including the absence of Q/K normalization. The main
+experiment uses RMSNorm epsilon $10^{-6}$. The published checkpoint configuration
 uses $10^{-5}$.
 
 The grid vocabulary uses 234 reinitialized embedding rows. All Transformer layers and
@@ -118,17 +118,17 @@ probabilities include the visit and risk adjustments.}
 
 \chapter{Public supervision and independent environment}\label{sec:environment}
 \section{Data provenance and split integrity}
-We use grid-navigation and scaled-game policy examples from a fixed revision of
+The study uses grid-navigation and scaled-game policy examples from a fixed revision of
 NanoJev-Data~\cite{nanojev}. Choice learns from the published action probabilities or a
 uniform distribution over listed optimal moves. The public solvability labels supervise
-Noul. An independent breadth-first search validates both targets. We retain maps of side
+Noul. An independent breadth-first search validates both targets. I retain maps of side
 length at most 16 and preserve the official splits.
-To check split integrity, we group maps that share the same wall and goal layout up to
+Split integrity is checked by grouping maps that share the same wall and goal layout up to
 rotation or reflection, irrespective of the agent's starting position.
 
 \input{generated_data_table}
 
-To increase coverage of larger mazes, we sample up to 64 reachable nonterminal positions
+To increase coverage of larger mazes, I sample up to 64 reachable nonterminal positions
 per canonical public training map. An independent breadth-first search (BFS) teacher supplies
 derived Choice and Score labels. The training set contains 2496 original public records and
 3345 derived records, for 5841 states: 4709 at size 4, 316 at size 8, and 816 at size 16.
@@ -352,12 +352,12 @@ without visitation history in Section~\ref{sec:planningfollowup}.
 The PPO auxiliary target is available for states whose episode ends within the current
 32-step rollout. The initial state of a 128-step timeout therefore receives no failure
 label from that episode, even though evaluation scores Noul at the initial state.
-To align supervision with evaluation, we fit a new linear Noul head to the frozen
+To align supervision with evaluation, I fit a new linear Noul head to the frozen
 backbone's initial observations and complete greedy episode outcomes.
 
-For each of the three full-policy checkpoints, we keep the Actor, shared backbone, and
-risk and memory adjustments fixed. We fit the head with Brier loss and an L2 penalty on
-768 new generated calibration maps. We use another 768 maps for testing, with 256 per
+For each of the three full-policy checkpoints, the Actor, shared backbone, and
+risk and memory adjustments remain fixed. The head is fitted with Brier loss and an L2 penalty on
+768 new generated calibration maps. Another 768 maps are used for testing, with 256 per
 size in each split. Map groups are disjoint from the public data, original holdouts
 and audited PPO training maps. Each predictor is scored on the same test trajectories
 and outcomes. The pooled baseline predicts the calibration success rate for its policy.
